@@ -25,7 +25,7 @@ window.PRODUTOS = [
     "vendidos": "+250mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-V.webp",
     "link": "https://meli.la/1ZoQLKy",
-    "porque": "A air fryer mais vendida do Brasil: mais de 250 mil vendidas, nota 4,9 e mais de 60% abaixo do preço cheio.",
+    "porque": "Mais de 250 mil vendidas e nota 4,9: cesto de 4 L e 1500 W para o dia a dia.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLB22530387"
@@ -81,7 +81,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_976102-MLA99511428534_112025-V.webp",
     "link": "https://meli.la/2DnQjcN",
-    "porque": "Processador, liquidificador, espremedor e batedor num aparelho só: 9 funções com 44% de desconto e nota 4,8.",
+    "porque": "Processador, liquidificador, espremedor e batedor num aparelho só: 9 funções e nota 4,8.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB24237358"
@@ -412,7 +412,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_968542-MLA114917833529_072026-V.webp",
     "link": "https://meli.la/15zqah8",
-    "porque": "Corta direto no recipiente, sem sujar a bancada; mais de 50% de desconto.",
+    "porque": "Corta direto no recipiente, sem sujar a bancada; vem com 16 peças.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLB75639524"
@@ -509,7 +509,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_685982-MLB110387533780_052026-V.webp",
     "link": "https://meli.la/12Kwb7H",
-    "porque": "Duas mantas de microfibra casal pelo preço de uma; leves, macias e fáceis de lavar, com mais de 10 mil vendidos.",
+    "porque": "Duas mantas de microfibra casal no mesmo kit; leves, macias e fáceis de lavar, com mais de 10 mil vendidos.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3940100603"
@@ -769,7 +769,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_799382-MLA100027685329_122025-V.webp",
     "link": "https://meli.la/2cy58bG",
-    "porque": "Cancelamento ativo de ruído por menos de R$ 120, 70% abaixo do preço cheio, com mais de 10 mil vendidos.",
+    "porque": "Cancelamento ativo de ruído com Bluetooth, nota 4,8 e mais de 10 mil vendidos.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB22616954"
@@ -809,7 +809,7 @@ window.PRODUTOS = [
     "precoAntigo": "R$ 199,99",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_670872-MLB118910761195_102026-V.webp",
     "link": "https://meli.la/2jCRtti",
-    "porque": "Doze cuecas de marca pela metade do preço, microfibra sem costura que não marca.",
+    "porque": "Doze cuecas de marca em microfibra sem costura que não marca.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU5386521979"
@@ -823,7 +823,7 @@ window.PRODUTOS = [
     "vendidos": "+500 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_760222-MLB118963406599_102026-V-vestido-longo-feminino-soltinho-com-alcas-vero-moda-casual.webp",
     "link": "https://meli.la/1pU8cNR",
-    "porque": "Vestido leve e fresquinho para o verão, com quase metade do preço de desconto.",
+    "porque": "Vestido leve e fresquinho para o verão, com alças e modelagem soltinha.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB5237277476"
