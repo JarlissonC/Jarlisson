@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Achadinhos de Casa e Cozinha — air fryer, panelas e utilidades com bom preço</title>
+  <meta name="description" content="Achadinhos de casa e cozinha selecionados no Mercado Livre: air fryer, panelas, cafeteiras, aspiradores e utilidades com nota alta e bom preço, e o motivo de cada escolha.">
+  <meta name="theme-color" content="#0b5d50">
+  <link rel="stylesheet" href="estilo.css?v=202612082359">
+  <!-- Pixel do Meta (Facebook/Instagram) -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '29478210728456690');
+    fbq('track', 'PageView');
+  </script>
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-inner">
+      <a class="marca" href="./" aria-label="Achadinhos, página inicial">
+        <span class="marca-icone" aria-hidden="true">🏷️</span>
+        <span class="marca-nome">Achadinhos<b>.</b></span>
+        <small>casa &amp; cozinha</small>
+      </a>
+      <label class="busca">
+        <span class="sr">Buscar produtos</span>
+        <input id="busca" type="search" placeholder="Buscar air fryer, cafeteira, mop..." autocomplete="off">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </label>
+    </div>
+    <nav class="categorias" aria-label="Categorias">
+      <div class="container filtros">
+        <button class="filtro ativo" data-cat="todos"><span aria-hidden="true">✨</span> Todos</button>
+        <button class="filtro" data-cat="eletroportateis"><span aria-hidden="true">🍳</span> Eletroportáteis</button>
+        <button class="filtro" data-cat="panelas"><span aria-hidden="true">🥘</span> Panelas e utensílios</button>
+        <button class="filtro" data-cat="organizacao"><span aria-hidden="true">🫙</span> Organização</button>
+        <button class="filtro" data-cat="limpeza"><span aria-hidden="true">🧹</span> Limpeza</button>
+        <button class="filtro" data-cat="casa"><span aria-hidden="true">🏠</span> Casa</button>
+        <button class="filtro" data-cat="outros"><span aria-hidden="true">🎁</span> Outros achados</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Achadinhos de casa e cozinha</h1>
+        <p>Produtos escolhidos a dedo no Mercado Livre, com nota alta, muitas vendas e bom preço. Em cada um, a gente conta por que vale a pena.</p>
+      </div>
+      <ul class="vantagens">
+        <li><span aria-hidden="true">⭐</span> Nota alta</li>
+        <li><span aria-hidden="true">📦</span> Mais vendidos</li>
+        <li><span aria-hidden="true">💸</span> Preço conferido todo dia</li>
+        <li class="cta-email"><a href="#ofertas-email"><span aria-hidden="true">📩</span> Ofertas no e-mail</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="barra">
+      <p id="contagem" class="contagem" aria-live="polite"></p>
+      <label class="ordem">Ordenar por
+        <select id="ordem">
+          <option value="relevancia">Mais relevantes</option>
+          <option value="desconto">Maior desconto</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="grade" class="grade"></div>
+
+    <section id="ofertas-email" class="cadastro" aria-labelledby="cadastro-titulo">
+      <div class="cadastro-texto">
+        <h2 id="cadastro-titulo">📩 Receba os melhores achadinhos no seu e-mail</h2>
+        <p>As ofertas com maior desconto da semana, direto na sua caixa de entrada. É grátis e você pode sair quando quiser.</p>
+      </div>
+      <form id="form-cadastro" class="cadastro-form" novalidate>
+        <label>Nome
+          <input name="nome" type="text" autocomplete="given-name" maxlength="80" required>
+        </label>
+        <label>E-mail
+          <input name="email" type="email" autocomplete="email" maxlength="120" required>
+        </label>
+        <label><span>WhatsApp <span class="opcional">(opcional)</span></span>
+          <input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 91234-5678" maxlength="20">
+        </label>
+        <label class="campo-oculto" aria-hidden="true">Não preencha
+          <input name="site" type="text" tabindex="-1" autocomplete="off">
+        </label>
+        <label class="consentimento">
+          <input name="consentimento" type="checkbox" value="sim" required>
+          <span>Quero receber ofertas do Achadinhos por e-mail (e por WhatsApp, se informei o número). Posso cancelar quando quiser. Li a <a href="privacidade.html">política de privacidade</a>.</span>
+        </label>
+        <button type="submit" class="botao-cadastro">Quero receber as ofertas</button>
+        <p id="cadastro-msg" class="cadastro-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <p class="aviso" role="note">
+      <strong>Transparência:</strong> este site participa do programa de afiliados do Mercado Livre.
+      Ao comprar pelos nossos links, podemos receber uma comissão, sem nenhum custo extra para você.
+      Preços e disponibilidade podem mudar; confira sempre na página do produto. <span id="atualizado"></span>
+    </p>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><b>Achadinhos</b> · casa &amp; cozinha · © <span id="ano"></span> · <a href="privacidade.html">Política de privacidade</a> · <a href="mailto:atendimento@qidinamico.com.br">atendimento@qidinamico.com.br</a></p>
+      <p class="rodape-pequeno">Mercado Livre é marca de seus respectivos donos. Este site é independente e não é operado pelo Mercado Livre.</p>
+    </div>
+  </footer>
+
+  <script src="produtos.js?v=202612082359"></script>
+  <script src="app.js?v=202612082359"></script>
+</body>
+</html>
