@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t">
+  <title id="t">Teste do ímã: se o ímã gruda no fundo da panela, ela funciona no fogão de indução</title>
+  <rect width="720" height="220" rx="24" fill="#e6f2ef"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(190 0)">
+      <ellipse cx="0" cy="120" rx="95" ry="22" fill="#2b2f36"/>
+      <rect x="-95" y="60" width="190" height="60" fill="#3a3f48"/>
+      <ellipse cx="0" cy="60" rx="95" ry="22" fill="#4a505a"/>
+      <g transform="translate(0 150)">
+        <path d="M-22 0 v22 a22 22 0 0 0 44 0 v-22 h-14 v22 a8 8 0 0 1 -16 0 v-22 z" fill="#ff6b3d"/>
+        <rect x="-22" y="-6" width="14" height="8" fill="#c8ccd6"/><rect x="8" y="-6" width="14" height="8" fill="#c8ccd6"/>
+      </g>
+      <text y="206" font-size="18" font-weight="700" fill="#0b5d50">grudou? serve na indução ✓</text>
+    </g>
+    <g transform="translate(530 0)">
+      <ellipse cx="0" cy="120" rx="95" ry="22" fill="#b9bfc7"/>
+      <rect x="-95" y="60" width="190" height="60" fill="#c8ccd6"/>
+      <ellipse cx="0" cy="60" rx="95" ry="22" fill="#dfe3e8"/>
+      <g transform="translate(125 150) rotate(35)">
+        <path d="M-22 0 v22 a22 22 0 0 0 44 0 v-22 h-14 v22 a8 8 0 0 1 -16 0 v-22 z" fill="#ff6b3d"/>
+        <rect x="-22" y="-6" width="14" height="8" fill="#c8ccd6"/><rect x="8" y="-6" width="14" height="8" fill="#c8ccd6"/>
+      </g>
+      <text y="206" font-size="18" fill="#4b5260">caiu? não serve</text>
+    </g>
+  </g>
+</svg>
