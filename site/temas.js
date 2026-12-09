@@ -25,7 +25,7 @@ window.TEMAS = [
     nome: "Natal",
     inicio: "2026-12-01",
     fim: "2026-12-25",
-    aprovado: false,
+    aprovado: true, // aprovado pelo dono em 09/12/2026
     cores: { marca: "#1e5b3a", marcaEscura: "#123d27", marcaClara: "#fbeeea", acento: "#c8102e" },
     banner: {
       etiqueta: "🎄 Especial de Natal",
