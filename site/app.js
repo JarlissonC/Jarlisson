@@ -71,6 +71,15 @@
     { url: "como-organizar-a-cozinha.html", re: /potes? de vidro|organizadores de acr|escorredor|estante multiuso/i },
     { url: "utensilios-que-poupam-tempo.html", re: /utens[ií]lios de silicone|fatiador|mandolin|t[áa]bua de corte|afiador/i }
   ];
+  // Vídeo oficial da marca por produto (idML -> id do YouTube). Fica aqui, fora do produtos.js,
+  // para a rotina das 07:00 não apagar. Produto sem vídeo oficial fica sem a caixinha.
+  var VIDEOS = {
+    MLB22530387: "vD2-2lRy3Jg", MLB52868715: "NwgpAb-7-kg", MLB45070708: "Ax_PoO0rCXQ",
+    MLB18927373: "qEP71mlcnr8", MLB18716121: "EsH1UyuQ4tc", MLB29691832: "dqp1Dxg962A",
+    MLB17003267: "RmA5WKjFzjk", MLB24237358: "-ZZWNj1BbcY", MLB22511808: "bxPuN6ARn4U",
+    MLB26797982: "ntRuIyikL-o", MLB47285674: "Eudhzudj68Q"
+  };
+  function videoDe(p) { var v = VIDEOS[p.idML]; return v && /^[\w-]{11}$/.test(v) ? v : null; }
   function guiaDe(p) {
     for (var i = 0; i < GUIAS.length; i++) if (GUIAS[i].re.test(p.nome || "")) return GUIAS[i];
     return null;
@@ -96,6 +105,8 @@
       var ok = linkValido(p.link);
       var abre = ok ? '<a class="card-link" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener">' : '<div class="card-link">';
       var fecha = ok ? "</a>" : "</div>";
+      var vid = videoDe(p);
+      var botao = '<span class="botao' + (ok ? "" : " desativado") + '">' + (ok ? "Ver oferta<span class=\"onde\"> no Mercado Livre</span>" : "Link em breve") + "</span>";
       var notaTxt = p.avaliacao ? String(p.avaliacao).replace(".", ",") : "";
       var nota = p.avaliacao
         ? '<p class="nota"><span class="valor">' + esc(notaTxt) + "</span>" +
@@ -113,9 +124,13 @@
             (p.precoAntigo ? '<p class="antigo">' + esc(p.precoAntigo) + "</p>" : "") +
             '<p class="preco">' + precoHtml(p.preco) + (off ? '<span class="off">' + off + "% OFF</span>" : "") + "</p>" +
             (p.porque ? '<p class="porque">' + esc(p.porque) + "</p>" : "") +
-            '<span class="botao' + (ok ? "" : " desativado") + '">' + (ok ? "Ver oferta<span class=\"onde\"> no Mercado Livre</span>" : "Link em breve") + "</span>" +
+            (vid ? "" : botao) +
           "</div>" +
         fecha +
+        (vid ? '<div class="card-video" data-video="' + vid + '"><button type="button" class="card-video-play" aria-label="Ver vídeo: ' + esc(p.nome) + '">' +
+            '<img src="https://i.ytimg.com/vi/' + vid + '/mqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">' +
+            '<span class="card-video-icone" aria-hidden="true">▶</span><span class="card-video-txt">Vídeo do fabricante</span></button></div>' +
+          (ok ? '<a class="card-link card-link-botao" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener">' + botao + "</a>" : '<div class="card-link-botao">' + botao + "</div>") : "") +
         (guiaDe(p) ? '<a class="botao-guia" href="' + guiaDe(p).url + '" data-produto="' + esc(p.nome) + '">📘 Ver guia de compra</a>' : "") +
         "</article>"
       );
@@ -135,6 +150,19 @@
 
   // Registra o clique em "Ver oferta" no Google Ads e no Pixel do Meta (sem dados pessoais)
   grade.addEventListener("click", function (e) {
+    var vb = e.target.closest && e.target.closest(".card-video-play");
+    if (vb) {
+      var box = vb.parentNode, id = box.getAttribute("data-video");
+      if (!/^[\w-]{11}$/.test(id)) return;
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+      f.title = vb.getAttribute("aria-label");
+      f.allow = "autoplay; encrypted-media; picture-in-picture";
+      f.allowFullscreen = true;
+      box.replaceChild(f, vb);
+      if (typeof window.fbq === "function") window.fbq("trackCustom", "AssistiuVideo", { content_name: vb.getAttribute("aria-label").replace("Ver vídeo: ", "") });
+      return;
+    }
     var g = e.target.closest && e.target.closest("a.botao-guia");
     if (g && typeof window.fbq === "function") {
       window.fbq("trackCustom", "CliqueGuia", { content_name: g.getAttribute("data-produto"), guia: g.getAttribute("href") });
