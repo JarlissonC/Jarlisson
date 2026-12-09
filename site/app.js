@@ -114,7 +114,7 @@
           (p.vendidos ? '<span class="vendidos">' + esc(p.vendidos) + "</span>" : "") + "</p>"
         : (p.vendidos ? '<p class="nota"><span class="vendidos">' + esc(p.vendidos) + "</span></p>" : "");
       return (
-        '<article class="card">' + abre +
+        '<article class="card' + (vid ? " com-video" : " sem-video") + '">' + abre +
           '<div class="foto">' + img +
             (p.destaque ? '<span class="selo">Achadinho do dia</span>' : "") +
           "</div>" +

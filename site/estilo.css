@@ -123,6 +123,8 @@ body {
 }
 .info .porque + .botao, .info .preco + .botao { margin-top: auto; }
 .info .porque { margin-bottom: 8px; }
+.card.sem-video .info h2 { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.card.sem-video .porque { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 0.85rem; line-height: 1.45; }
 .card:hover .botao { background: var(--marca-escura); }
 .botao.desativado { background: #c8ccd6; }
 .card-video { margin: 0 14px 10px; }
