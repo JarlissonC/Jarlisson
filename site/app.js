@@ -116,14 +116,19 @@
   busca.addEventListener("input", render);
   ordem.addEventListener("change", render);
 
-  // Pixel do Meta: registra o clique em "Ver oferta" (sem dados pessoais)
+  // Registra o clique em "Ver oferta" no Google Ads e no Pixel do Meta (sem dados pessoais)
   grade.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a.card-link");
-    if (!a || typeof window.fbq !== "function") return;
+    if (!a) return;
     var p = (window.PRODUTOS || []).filter(function (x) { return x.link === a.getAttribute("href"); })[0];
     if (!p) return;
-    var dados = { content_name: p.nome, content_category: nomesCat[p.categoria] || p.categoria, content_type: "product" };
     var v = numero(p.preco);
+    // Google Ads: conversão "Clique na oferta" (sem dados pessoais)
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "conversion", { send_to: "AW-17866222394/q7XVCNnLosgdELrWo8dC", value: 0, currency: "BRL" });
+    }
+    if (typeof window.fbq !== "function") return;
+    var dados = { content_name: p.nome, content_category: nomesCat[p.categoria] || p.categoria, content_type: "product" };
     if (v) { dados.value = v; dados.currency = "BRL"; }
     window.fbq("track", "ViewContent", dados);
     window.fbq("trackCustom", "CliqueOferta", dados);
