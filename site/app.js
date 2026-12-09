@@ -149,7 +149,7 @@
   ordem.addEventListener("change", render);
 
   // Registra o clique em "Ver oferta" no Google Ads e no Pixel do Meta (sem dados pessoais)
-  grade.addEventListener("click", function (e) {
+  function aoClicar(e) {
     var vb = e.target.closest && e.target.closest(".card-video-play");
     if (vb) {
       var box = vb.parentNode, id = box.getAttribute("data-video");
@@ -179,9 +179,13 @@
     if (typeof window.fbq !== "function") return;
     var dados = { content_name: p.nome, content_category: nomesCat[p.categoria] || p.categoria, content_type: "product" };
     if (v) { dados.value = v; dados.currency = "BRL"; }
+    var vt = a.closest(".vitrine");
+    if (vt) dados.vitrine = vt.getAttribute("data-vitrine");
+    if (temaAtivo) dados.tema = temaAtivo.id;
     window.fbq("track", "ViewContent", dados);
     window.fbq("trackCustom", "CliqueOferta", dados);
-  });
+  }
+  grade.addEventListener("click", aoClicar);
 
   document.getElementById("ano").textContent = new Date().getFullYear();
   var atu = document.getElementById("atualizado");
@@ -217,6 +221,90 @@
         })
         .then(function () { botao.disabled = false; botao.textContent = "Quero receber as ofertas"; });
     });
+  }
+
+  // ---------- Tema por data (temas.js) ----------
+  // temas.js é carregado por aqui mesmo, então o index.html não precisa mudar
+  // e a rotina das 07:00 (que só mexe em produtos.js) não interfere.
+  var temaAtivo = null;
+  function hojeBrasilia() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); }
+  function escolherTema(temas) {
+    var pedido = (location.search.match(/[?&]tema=([\w-]+)/) || [])[1];
+    if (pedido === "nenhum") return null;
+    if (pedido) return temas.filter(function (t) { return t.id === pedido; })[0] || null;
+    var hoje = hojeBrasilia();
+    return temas.filter(function (t) { return t.aprovado && t.inicio <= hoje && hoje <= t.fim; })[0] || null;
+  }
+  function produtosDaVitrine(v, usados) {
+    var re = v.nome ? new RegExp(v.nome, "i") : null;
+    var fora = v.fora ? new RegExp(v.fora, "i") : null;
+    return (window.PRODUTOS || []).filter(function (p) {
+      var n = numero(p.preco);
+      return !p.oculto && linkValido(p.link) && !usados[p.link] &&
+        (!re || re.test(p.nome || "")) && (!fora || !fora.test(p.nome || "")) &&
+        (!v.categorias || v.categorias.indexOf(p.categoria) !== -1) &&
+        (!v.precoMax || (n && n <= v.precoMax)) &&
+        (!v.precoMin || (n && n >= v.precoMin));
+    }).sort(function (x, y) {
+      return (y.avaliacao || 0) - (x.avaliacao || 0) || pctOff(y) - pctOff(x);
+    }).slice(0, v.limite || 8).map(function (p) { usados[p.link] = 1; return p; });
+  }
+  function aplicarTema(t) {
+    temaAtivo = t;
+    var raiz = document.documentElement.style, c = t.cores || {};
+    if (c.marca) raiz.setProperty("--marca", c.marca);
+    if (c.marcaEscura) raiz.setProperty("--marca-escura", c.marcaEscura);
+    if (c.marcaClara) raiz.setProperty("--marca-clara", c.marcaClara);
+    if (c.acento) raiz.setProperty("--acento", c.acento);
+    document.body.setAttribute("data-tema", t.id);
+    var cor = document.querySelector('meta[name="theme-color"]');
+    if (cor && c.marca) cor.setAttribute("content", c.marca);
+
+    var b = t.banner || {};
+    var sec = document.createElement("section");
+    sec.className = "tema";
+    sec.setAttribute("aria-label", t.nome);
+    var usados = {}; // o mesmo produto não se repete em duas vitrines
+    var vitrinesHtml = (t.vitrines || []).map(function (v, i) {
+      var itens = produtosDaVitrine(v, usados);
+      if (itens.length < 2) return "";
+      return '<div class="vitrine" data-vitrine="' + esc(t.id + "-" + (i + 1)) + '">' +
+        "<h2>" + esc(v.titulo) + "</h2>" + (v.descricao ? '<p class="vitrine-desc">' + esc(v.descricao) + "</p>" : "") +
+        '<div class="vitrine-faixa">' + itens.map(function (p) {
+          var off = pctOff(p);
+          return '<a class="card-link vitrine-item" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener">' +
+            '<span class="vitrine-foto">' + (p.imagem ? '<img src="' + esc(p.imagem) + '" alt="' + esc(p.nome) + '" loading="lazy" referrerpolicy="no-referrer">' : "") + "</span>" +
+            '<span class="vitrine-nome">' + esc(p.nome) + "</span>" +
+            '<span class="vitrine-preco">' + precoHtml(p.preco) + (off ? '<span class="off">' + off + "% OFF</span>" : "") + "</span>" +
+            '<span class="vitrine-botao">Ver oferta</span></a>';
+        }).join("") + "</div></div>";
+    }).join("");
+    sec.innerHTML =
+      '<div class="container">' +
+        '<div class="tema-banner">' +
+          '<div class="tema-texto">' +
+            (b.etiqueta ? '<span class="tema-etiqueta">' + esc(b.etiqueta) + "</span>" : "") +
+            "<h2>" + esc(b.titulo || t.nome) + "</h2>" +
+            (b.texto ? "<p>" + esc(b.texto) + "</p>" : "") +
+            (b.nota ? '<p class="tema-nota">' + esc(b.nota) + "</p>" : "") +
+          "</div>" +
+          (b.imagem ? '<img class="tema-img" src="' + esc(b.imagem) + '" alt="' + esc(b.alt || "") + '">' : "") +
+        "</div>" + vitrinesHtml +
+      "</div>";
+    var hero = document.querySelector(".hero");
+    if (hero && hero.parentNode) hero.parentNode.insertBefore(sec, hero.nextSibling);
+    sec.addEventListener("click", aoClicar);
+    if (typeof window.fbq === "function") window.fbq("trackCustom", "VerTema", { tema: t.id });
+  }
+  function iniciarTema() {
+    try { var t = escolherTema(window.TEMAS || []); if (t) aplicarTema(t); } catch (err) { /* tema nunca derruba a página */ }
+  }
+  if (window.TEMAS) iniciarTema();
+  else {
+    var st = document.createElement("script");
+    st.src = "temas.js?v=" + hojeBrasilia().replace(/-/g, "");
+    st.onload = iniciarTema;
+    document.body.appendChild(st);
   }
 
   render();
