@@ -299,6 +299,8 @@ body {
   .placar { grid-template-columns: repeat(2, 1fr); }
   .pros-contras { grid-template-columns: 1fr; }
   .botao-review { margin: -4px 10px 10px; font-size: 0.78rem; padding: 7px 6px; }
+}
+
 /* ---------- Tema por data (temas.js): banner e vitrines ---------- */
 .tema { padding: 14px 0 4px; }
 .tema-banner {
