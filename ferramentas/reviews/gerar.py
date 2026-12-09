@@ -17,7 +17,7 @@ import pathlib
 
 AQUI = pathlib.Path(__file__).resolve().parent
 SITE = AQUI.parent.parent / "site"
-VERSOES = {"versao_css": "202612091300", "versao_produtos": "202612082359", "versao_guia": "202612090300"}
+VERSOES = {"versao_css": "202612091330", "versao_produtos": "202612082359", "versao_guia": "202612090300"}
 
 
 def li(itens):

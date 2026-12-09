@@ -33,3 +33,11 @@ Publicar: nada aqui vai para o ar sozinho. Qualquer mudança só é copiada para
 | `../ferramentas/reviews/` | Modelo (`modelo.html`), dados de cada review (`dados/*.json`) e `gerar.py`, que monta as páginas. Não vai para a Hostinger. |
 
 Review novo: copie um JSON de `ferramentas/reviews/dados/`, escreva o conteúdo (texto próprio, sem copiar comentários de terceiros, com fonte e data), rode `python3 ferramentas/reviews/gerar.py`, acrescente a URL no `sitemap.xml`, o par `idML: arquivo` na lista `REVIEWS` do `app.js` (cria o botão "⭐ Ler o review completo" no card) e o link na seção "Reviews sinceros" do `index.html`.
+## Temas por data (dez/2026)
+
+| Arquivo | O que faz |
+|---|---|
+| `temas.js` | Lista de temas sazonais (Natal, Ano novo, Volta às aulas...): datas, cores, banner e vitrines por regra (nome/categoria/preço). A rotina das 07:00 não mexe nele. Só entra no ar sozinho com `aprovado: true`; prévia com `?tema=natal`, desligar com `?tema=nenhum`. |
+| `img/temas/*.svg` | Artes dos banners (robô mascote). |
+
+O `app.js` carrega o `temas.js` por conta própria, então o `index.html` não muda a cada data. Calendário completo: `calendario/calendario-comercial-2027.md` nos arquivos do projeto.
