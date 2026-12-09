@@ -13,7 +13,7 @@
 //  oculto:      true esconde o produto (a rotina diária marca quando o link quebra)
 //  idML/falhas: controle interno da rotina diária — não precisa mexer
 // ============================================================
-window.ATUALIZADO_EM = "08/12/2026";
+window.ATUALIZADO_EM = "09/12/2026";
 
 window.PRODUTOS = [
   {
@@ -25,7 +25,7 @@ window.PRODUTOS = [
     "vendidos": "+250mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775407-MLA99776749612_122025-V.webp",
     "link": "https://meli.la/1ZoQLKy",
-    "porque": "Mais de 250 mil vendidas e nota 4,9: cesto de 4 L e 1500 W para o dia a dia.",
+    "porque": "Batata, frango e pão de queijo crocantes sem óleo e sem fritura espirrando. O cesto quadrado de 4 L serve 2 a 3 pessoas por vez e o timer desliga sozinho.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLB22530387"
@@ -33,7 +33,7 @@ window.PRODUTOS = [
   {
     "nome": "Air Fryer Elgin Quad Fry 4,2 L 1400 W",
     "categoria": "eletroportateis",
-    "preco": "R$ 189,90",
+    "preco": "R$ 263,00",
     "precoAntigo": "R$ 299,00",
     "avaliacao": 4.8,
     "vendidos": "+100mil vendidos",
@@ -61,13 +61,13 @@ window.PRODUTOS = [
   {
     "nome": "Panela de Pressão Elétrica Philco 6 L",
     "categoria": "eletroportateis",
-    "preco": "R$ 369,00",
+    "preco": "R$ 357,93",
     "precoAntigo": "R$ 549,90",
     "avaliacao": 4.9,
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_835498-MLA99535706272_122025-V.webp",
     "link": "https://meli.la/2Wwq8si",
-    "porque": "Cozinha feijão e carne com segurança, sem vigiar o fogão e com desligamento automático. Nota 4,9.",
+    "porque": "Feijão, carne de panela e arroz sem ficar vigiando o fogão: você programa, sai de perto e ela desliga sozinha quando termina. A tampa travada com controle de pressão dá mais segurança que a panela de pressão comum, e os 6 L dão conta da família.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB16141678"
@@ -75,13 +75,13 @@ window.PRODUTOS = [
   {
     "nome": "Multiprocessador Mondial Turbo Chef 9 em 1 1000 W",
     "categoria": "eletroportateis",
-    "preco": "R$ 331,48",
+    "preco": "R$ 326,02",
     "precoAntigo": "R$ 596,90",
     "avaliacao": 4.8,
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_976102-MLA99511428534_112025-V.webp",
     "link": "https://meli.la/2DnQjcN",
-    "porque": "Processador, liquidificador, espremedor e batedor num aparelho só: 9 funções e nota 4,8.",
+    "porque": "Processador, liquidificador, espremedor e batedor num aparelho só: 9 funções com 44% de desconto e nota 4,8.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB24237358"
@@ -89,13 +89,13 @@ window.PRODUTOS = [
   {
     "nome": "Mixer Turbo 3 em 1 1000 W com 5 Velocidades",
     "categoria": "eletroportateis",
-    "preco": "R$ 133,41",
-    "precoAntigo": "R$ 179,90",
+    "preco": "R$ 132,05",
+    "precoAntigo": "R$ 199,90",
     "avaliacao": 4.9,
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_614678-MLA121908866667_112026-V.webp",
     "link": "https://meli.la/26gZ1rT",
-    "porque": "Mixer, batedor e picador com 1000 W: faz sopa cremosa direto na panela. Nota 4,9.",
+    "porque": "Sopa cremosa, purê e molho batidos direto na panela, sem passar para o liquidificador e sujar mais louça. Vem com batedor para clara em neve e um picador para alho e cebola. Ocupa pouco espaço: cabe numa gaveta.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB43005614"
@@ -109,7 +109,7 @@ window.PRODUTOS = [
     "vendidos": "+5mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_697661-MLA120299109291_102026-V.webp",
     "link": "https://meli.la/33REFMW",
-    "porque": "Pica cebola, carne e legumes em segundos no copo de 2 L, por cerca de R$ 70.",
+    "porque": "Carne moída na hora, frango desfiado, farofa e cebola picada em segundos, sem faca e sem chorar. O copo de inox de 2 L não pega cheiro nem mancha, e o botão pulsar deixa você escolher entre pedaços maiores ou bem picadinho.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB79092222"
@@ -123,7 +123,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_897457-MLA121633136789_112026-V.webp",
     "link": "https://meli.la/2cBCsLh",
-    "porque": "Pequeno e fácil de lavar, perfeito para alho, cebola e temperos do dia a dia. Nota 4,9.",
+    "porque": "Alho, cebola e cheiro-verde picados em segundos, sem tábua e sem cheiro na mão. O copo pequeno é do tamanho certo para os temperos do dia, e as lâminas de inox não enferrujam. Fica bem na bancada e lava rápido.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB62194255"
@@ -137,7 +137,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_675651-MLA108979965722_032026-V.webp",
     "link": "https://meli.la/2BpiS7g",
-    "porque": "Sem fio e recarregável por USB: tritura alho e temperos em segundos e cabe na gaveta. Menos de R$ 30.",
+    "porque": "Sem fio: carrega no USB e tritura alho, cebola e pimenta em segundos onde você estiver, sem tomada por perto. Acaba com o cheiro de alho nos dedos e com a faquinha. É tão pequeno que guarda na gaveta dos talheres.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB67424208"
@@ -150,7 +150,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_688841-MLA99452401548_112025-V.webp",
     "link": "https://meli.la/1bdmjwS",
-    "porque": "Versão branca do triturador recarregável: acaba com o cheiro de alho na mão por menos de R$ 30.",
+    "porque": "A versão branca do triturador recarregável: carrega no USB e pica alho, cebola e temperos em segundos, sem fio e sem tomada. Nada de cheiro de alho na mão nem de tábua para lavar. Pequeno, cabe em qualquer gaveta.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB29050257"
@@ -172,8 +172,7 @@ window.PRODUTOS = [
   {
     "nome": "Cafeteira Elétrica Mondial Dolce Arome 550 W",
     "categoria": "eletroportateis",
-    "preco": "R$ 91,61",
-    "precoAntigo": "R$ 176,90",
+    "preco": "R$ 91,69",
     "avaliacao": 4.8,
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_777003-MLA99397735744_112025-V.webp",
@@ -200,8 +199,8 @@ window.PRODUTOS = [
   {
     "nome": "Cafeteira Dolce Gusto Genio S Plus Arno 110 V",
     "categoria": "eletroportateis",
-    "preco": "R$ 509,90",
-    "precoAntigo": "R$ 779,90",
+    "preco": "R$ 579,00",
+    "precoAntigo": "R$ 1099,00",
     "avaliacao": 4.9,
     "vendidos": "+50mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_998097-MLA115435101684_082026-V.webp",
@@ -233,7 +232,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_688438-MLA99935266235_112025-V.webp",
     "link": "https://meli.la/1ytaHUy",
-    "porque": "Varre, aspira e passa pano sozinho enquanto você faz outra coisa.",
+    "porque": "Varre, aspira e passa pano sozinho enquanto você trabalha ou descansa. Tem 7,5 cm de altura e entra embaixo de cama e sofá, onde a vassoura não chega. O sensor antiqueda evita que ele caia da escada. Só não volta sozinho para a base.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB45423603"
@@ -275,7 +274,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_613299-MLA111343948881_052026-V.webp",
     "link": "https://meli.la/1aytqUT",
-    "porque": "Balde com rodinhas que vai de cômodo em cômodo; o cabo de 130 cm poupa as costas.",
+    "porque": "Passar pano sem torcer com a mão e sem carregar balde pesado: as rodinhas levam o balde de cômodo em cômodo e o cesto de inox centrifuga o pano. O cabo de 1,3 m poupa as costas, e vem refil extra para trocar.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB44676406"
@@ -288,7 +287,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_611776-MLA110919023489_042026-V.webp",
     "link": "https://meli.la/18BaB8a",
-    "porque": "Borrifa o produto direto no chão sem balde: limpeza rápida da cozinha em poucos minutos. Nota 4,8.",
+    "porque": "Aperta o gatilho e o produto sai em spray direto no chão: a limpeza rápida da cozinha ou do banheiro, sem encher balde. A cabeça gira 360° e entra embaixo dos móveis. Ocupa o lugar de uma vassoura atrás da porta.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB68374477"
@@ -302,7 +301,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_718500-MLA100113170363_122025-V.webp",
     "link": "https://meli.la/1qTaB9o",
-    "porque": "Forro de silicone protege o cesto da air fryer e acaba com a gordura grudada; vai também ao micro-ondas.",
+    "porque": "Forre o cesto da air fryer e acabe com a gordura grudada e com o cesto de molho na pia. O silicone aguenta o calor, é antiaderente e vai também ao micro-ondas. É só tirar, lavar e usar de novo.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB59321432"
@@ -315,7 +314,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764148-MLA101398695992_122025-V.webp",
     "link": "https://meli.la/2DDQdqL",
-    "porque": "Seis formas por cerca de R$ 20: deixam o cesto limpo e servem também no forno.",
+    "porque": "Seis formas de silicone para a air fryer e o forno: bolo, ovo, pão de queijo e porções individuais sem untar e sem sujar o cesto. São antiaderentes, desenformam fácil e lavam em segundos.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB63331182"
@@ -328,7 +327,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_845092-MLB105513152188_012026-V-forma-de-silicone-quadrada-p-airfryer-19cm-fritadeira-4-6l.webp",
     "link": "https://meli.la/1SAisRJ",
-    "porque": "Feita no tamanho do cesto quadrado de 4 a 6 L; nota 4,8.",
+    "porque": "Feita no tamanho do cesto quadrado das air fryers de 4 a 6 L: protege o cesto, segura a gordura e deixa a limpeza para uma enxaguada. Serve para assar bolo, legumes e carne sem grudar.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB6208482258"
@@ -342,7 +341,7 @@ window.PRODUTOS = [
     "vendidos": "+50mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_646397-MLA99585880706_122025-V.webp",
     "link": "https://meli.la/2CA7STq",
-    "porque": "Doze peças de silicone que não riscam a panela antiaderente; nota 4,9 com mais de 50 mil vendidos.",
+    "porque": "Doze peças de silicone que não riscam a panela antiaderente, então ela dura muito mais. Aguentam até 220 °C sem derreter, e o cabo de madeira não esquenta na mão. É o kit básico da cozinha completo de uma vez. Lave na pia, não na lava-louças.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB57714103"
@@ -356,7 +355,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_683447-MLB107590162861_022026-V-kit-utensilios-silicone-c-cabo-de-madeira-e-facas-em-inox.webp",
     "link": "https://meli.la/2aapFYe",
-    "porque": "Utensílios de silicone e facas de inox no mesmo kit: monta a gaveta da cozinha de uma vez.",
+    "porque": "Utensílios de silicone que não riscam a panela e facas de inox no mesmo kit: monta a gaveta da cozinha de uma vez, ótimo para casa nova ou para presentear. O cabo de madeira não esquenta na mão.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB3404650131"
@@ -370,7 +369,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_635962-MLB115896499289_082026-V.webp",
     "link": "https://meli.la/2H66cTw",
-    "porque": "Um lado inox para carne e outro para legumes; não absorve cheiro e é fácil de higienizar.",
+    "porque": "Superfície de inox para carne crua: não absorve sangue nem cheiro e higieniza com água e sabão. Com 36 x 25 cm, sobra espaço para cortar, e ela não escorrega na bancada. Combine com um afiador, porque o inox gasta o fio da faca mais rápido.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLBU3487064882"
@@ -384,9 +383,9 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_627776-MLA113348255006_072026-V.webp",
     "link": "https://meli.la/1AG8Wpa",
-    "porque": "Material antibacteriano que não cria mofo como a de madeira, por menos de R$ 25.",
+    "porque": "Tábua de polietileno que não cria mofo como a de madeira velha e vai na lava-louças. A canaleta segura o caldo da carne e do tomate, então nada escorre para a bancada. Com 34 x 28 cm, corta um frango inteiro com folga.",
     "destaque": false,
-    "falhas": 0,
+    "falhas": 1,
     "idML": "MLB63569308"
   },
   {
@@ -398,7 +397,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_990223-MLA116508857296_092026-V.webp",
     "link": "https://meli.la/1te53UM",
-    "porque": "Fatia, rala e corta à julienne em segundos, com lâminas de inox intercambiáveis.",
+    "porque": "Rodela, palito, ralado fino e grosso no mesmo tamanho, em segundos: salada e batata frita prontas sem horas de faca. O que você corta cai direto no recipiente. Use sempre o protetor de mão, porque as lâminas são muito afiadas.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB60939490"
@@ -412,7 +411,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_968542-MLA114917833529_072026-V.webp",
     "link": "https://meli.la/15zqah8",
-    "porque": "Corta direto no recipiente, sem sujar a bancada; vem com 16 peças.",
+    "porque": "Fatia, rala e corta em palitos direto no recipiente, sem sujar a bancada e sem esforço. As lâminas de inox trocam conforme a receita e tudo vai na lava-louças. Compacto, guarda na gaveta. Use o protetor de mão.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLB75639524"
@@ -426,7 +425,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_742925-MLA110436155657_042026-V.webp",
     "link": "https://meli.la/1hfsCVA",
-    "porque": "Vidro borossilicato aguenta água gelada e chá quente, e a tampa hermética vai direto para a geladeira.",
+    "porque": "Água gelada, suco e chá quente na mesma jarra: o vidro borossilicato aguenta a diferença de temperatura sem trincar. A tampa de inox fecha bem e vai direto para a geladeira. Vidro não pega cheiro nem gosto.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB67721707"
@@ -439,7 +438,7 @@ window.PRODUTOS = [
     "vendidos": "+50 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_900841-MLB119164406575_102026-V-kit-2-porta-azeite-e-vinagre-com-bico-dosador-spray-vidro.webp",
     "link": "https://meli.la/1oVy9H5",
-    "porque": "O spray espalha o azeite certinho na salada e na air fryer, sem exagerar na quantidade.",
+    "porque": "O spray espalha o azeite certinho na salada, na frigideira e na air fryer, sem exagerar na quantidade. Você usa menos óleo e o vidro fica bonito na mesa. São dois: um para azeite e outro para vinagre.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB4710712723"
@@ -453,7 +452,7 @@ window.PRODUTOS = [
     "vendidos": "+5mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_732829-MLA110978357978_052026-V.webp",
     "link": "https://meli.la/2bpRxz9",
-    "porque": "Fica na parede e libera a bancada; dobra quando não está em uso.",
+    "porque": "Preso na parede, libera a bancada inteira para cozinhar. Cabem 10 pratos, copos e talheres, e depois de secar a louça ele dobra e ocupa só uns 10 cm. Ideal para cozinha pequena. Precisa furar a parede.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB68820239"
@@ -467,7 +466,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_926039-MLA99642993097_112025-V.webp",
     "link": "https://meli.la/2LprQB5",
-    "porque": "Motor de 1100 W e jarra de 2,6 L: dá conta de vitamina, massa e gelo para a família toda, com mais de 10 mil vendidos e nota 4,8.",
+    "porque": "Suco, vitamina, massa de bolo e panqueca para a família toda: a jarra de 2,6 L faz uns 2 litros de uma vez. Tem 4 velocidades e é leve para guardar. O 1100 é o nome do modelo; a ficha do anúncio informa 600 W.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB62577381"
@@ -481,7 +480,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_907345-MLB111624761534_062026-V.webp",
     "link": "https://meli.la/1g84bp8",
-    "porque": "Vidro vai do freezer ao forno e ao micro-ondas sem trocar de pote; tampa hermética segura o cheiro e o vazamento na marmita.",
+    "porque": "Marmita da semana do freezer direto para o forno ou micro-ondas, sem trocar de pote. A tampa hermética segura cheiro e vazamento na bolsa, e os potes retangulares empilham certinho na geladeira. O vidro vai na lava-louças.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3817024906"
@@ -492,10 +491,10 @@ window.PRODUTOS = [
     "preco": "R$ 48,99",
     "precoAntigo": "R$ 99,99",
     "avaliacao": 4.4,
-    "vendidos": "+5mil vendidos",
+    "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_879721-MLB115920850639_082026-V.webp",
     "link": "https://meli.la/1NCbSwo",
-    "porque": "Inox de parede dupla mantém a bebida gelada por horas; 1,2 L dá para o dia todo e vem com canudo e escova de limpeza.",
+    "porque": "A bebida fica gelada por horas no inox de parede dupla, mesmo no calor. Com 1,2 L, dá para a água do dia inteiro sem ir encher toda hora. Vem com tampa, canudo e escovinha para limpar por dentro.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU4689539388"
@@ -509,7 +508,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_685982-MLB110387533780_052026-V.webp",
     "link": "https://meli.la/12Kwb7H",
-    "porque": "Duas mantas de microfibra casal no mesmo kit; leves, macias e fáceis de lavar, com mais de 10 mil vendidos.",
+    "porque": "Duas mantas de microfibra tamanho casal: leves, macias e quentinhas para o sofá ou a cama nas noites frias. Secam rápido depois de lavar e não soltam pelo. Uma fica em uso enquanto a outra vai para a máquina.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3940100603"
@@ -523,7 +522,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_877054-MLA113922432229_062026-V.webp",
     "link": "https://meli.la/1jd2zca",
-    "porque": "Vidro borossilicato com vedação de silicone: grãos, café e massas ficam frescos e à vista na bancada. Nota 4,9 com mais de 10 mil vendidos.",
+    "porque": "Arroz, café, grãos e biscoito sequinhos e longe de formiga e caruncho. O vidro deixa ver de longe o que está acabando, e a tampa de bambu com vedação deixa a bancada bonita. Cada pote tem 1 L. A tampa não vai na lava-louças.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB66818007"
@@ -537,7 +536,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_846694-MLA120225355865_102026-V.webp",
     "link": "https://meli.la/33dCEWY",
-    "porque": "Dez peças com antiaderente de 7 camadas montam a cozinha inteira de uma vez; ótimo para casa nova.",
+    "porque": "Dez peças com antiaderente de 7 camadas: monta a cozinha inteira de uma vez, perfeito para casa nova. Ovo e peixe não grudam e a louça sai fácil. Para durar, use utensílios de silicone ou madeira em vez de metal.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB80508624"
@@ -551,7 +550,7 @@ window.PRODUTOS = [
     "vendidos": "+5mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_981079-MLA114270992160_082026-V.webp",
     "link": "https://meli.la/2xxk9i2",
-    "porque": "Estrutura com revestimento inox que não enferruja fácil e organiza pratos, copos e talheres num espaço só.",
+    "porque": "Dois andares no espaço de um: pratos embaixo, copos e potes em cima. A bica gira e manda a água direto para a pia, sem molhar a bancada. Cabem 11 pratos e tem lugar para os talheres. Ocupa uns 40 x 29 cm.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB72907406"
@@ -565,7 +564,7 @@ window.PRODUTOS = [
     "vendidos": "+100 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_870133-MLA108246150209_032026-V.webp",
     "link": "https://meli.la/1osxSPi",
-    "porque": "Faca afiada corta mais rápido e com menos risco; esse afiador 4 em 1 resolve em segundos por menos de R$ 20.",
+    "porque": "A faca volta a cortar tomate sem amassar: é só puxar a lâmina pelas fendas algumas vezes. Faca afiada é mais rápida e mais segura, porque não escorrega. Afia também tesoura e cabe na gaveta. Não serve para faca de serrinha.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB66267765"
@@ -579,7 +578,7 @@ window.PRODUTOS = [
     "vendidos": "+100 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_937613-MLB116688287930_092026-V.webp",
     "link": "https://meli.la/2iE9oxC",
-    "porque": "Mistura café, achocolatado e whey sozinha com um botão, sem colher e sem grumos.",
+    "porque": "Café com leite, achocolatado e whey misturados com um botão, sem colher e sem grumos no fundo. A caneca de inox é prática para levar ao trabalho ou à academia. Lave sem mergulhar a base.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3932196852"
@@ -593,7 +592,7 @@ window.PRODUTOS = [
     "vendidos": "+5mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_615811-MLB117757139289_092026-V.webp",
     "link": "https://meli.la/1DA7jfg",
-    "porque": "Ovo no ponto certo (mole, médio ou duro) sem vigiar panela; nota 4,9 com mais de 5 mil vendidos.",
+    "porque": "Ovo cozido no ponto certo, mole, médio ou duro, sem vigiar a panela e sem gastar gás. Você coloca a água medida, liga e pode cuidar de outra coisa. Bom para o café da manhã corrido e para a dieta. Este é 220 V.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU1728306521"
@@ -607,7 +606,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_723259-MLA95957722199_102025-V.webp",
     "link": "https://meli.la/2fZAGgq",
-    "porque": "Geladeira e armário organizados à vista: dá para ver o que acabou antes de ir ao mercado.",
+    "porque": "Geladeira e armário divididos por caixas: café da manhã, frios, frutas. Todo mundo acha e guarda no lugar certo, e você vê o que acabou antes de ir ao mercado. São 6 caixas de acrílico de 24 x 11 x 8 cm.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB58685079"
@@ -621,7 +620,7 @@ window.PRODUTOS = [
     "vendidos": "+5mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_732694-MLB90763836288_082025-V.webp",
     "link": "https://meli.la/1HGaL2M",
-    "porque": "Libera a bancada colocando o micro-ondas no alto e ainda ganha prateleiras para temperos e utensílios.",
+    "porque": "O micro-ondas sobe para a estante e a bancada fica livre para cozinhar. Embaixo, ganha prateleiras para air fryer, panelas ou temperos. Tem 62,5 cm de largura e 28 cm de fundo: confira a profundidade do seu micro-ondas.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3391383866"
@@ -635,7 +634,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_901690-MLB114883500633_072026-V.webp",
     "link": "https://meli.la/2Yknm9U",
-    "porque": "Gira 360° e tem jato chuveirinho: lava a louça mais rápido e economiza água. Kit com 3.",
+    "porque": "Encaixa na torneira e vira chuveirinho que gira 360°: o jato alcança o canto da cuba e enxágua a louça mais rápido. O ar misturado na água deixa o jato mais forte gastando menos. São 3 bicos para cozinha, banheiro e tanque.",
     "destaque": true,
     "falhas": 0,
     "idML": "MLBU1983270895"
@@ -649,7 +648,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_932752-MLA112152878764_062026-V.webp",
     "link": "https://meli.la/2gYu2mK",
-    "porque": "Tira vassoura, rodo e mop do chão e organiza a área de serviço; nota 4,9 com mais de 10 mil vendidos.",
+    "porque": "Vassoura, rodo, mop e pá pendurados na parede, sem cair atrás da porta. Os 7 ganchos prendem o cabo e aguentam até 30 kg, até o mop molhado. Com 37,5 cm, cabe atrás da porta da área de serviço. Precisa furar a parede.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB51339648"
@@ -663,7 +662,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_916574-MLA105358329465_012026-V.webp",
     "link": "https://meli.la/1Ys6UC8",
-    "porque": "Microfibra absorve mais e não solta fiapo: serve para louça, vidro, móveis e carro.",
+    "porque": "Microfibra absorve mais água que pano comum e não solta fiapo: louça, vidro, espelho, móveis e carro brilhando sem marca. São 10 panos de 25 x 25 cm, então dá para separar um para cada cômodo. Lava e reaproveita.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB64598228"
@@ -677,7 +676,7 @@ window.PRODUTOS = [
     "vendidos": "+500 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_812692-MLB108578075727_032026-V.webp",
     "link": "https://meli.la/1y3YV5v",
-    "porque": "Abre no pedal sem encostar a mão e o balde interno sai para lavar; inox combina com qualquer cozinha.",
+    "porque": "Abre no pedal, sem encostar a mão na tampa. O balde interno sai para esvaziar e lavar, e o inox combina com qualquer cozinha. Com 15 L, segura o lixo de um ou dois dias de uma família pequena.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU1966076606"
@@ -689,7 +688,7 @@ window.PRODUTOS = [
     "precoAntigo": "R$ 299,99",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_670435-MLB118574900354_102026-V.webp",
     "link": "https://meli.la/2PNFGY8",
-    "porque": "Mesa compacta que cabe em cozinha pequena ou apartamento, com visual industrial moderno.",
+    "porque": "Mesa compacta que cabe em cozinha pequena ou apartamento, com visual industrial moderno. Bom tamanho para as refeições do dia a dia de um casal ou família pequena, sem tomar a passagem.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU5452583588"
@@ -702,7 +701,7 @@ window.PRODUTOS = [
     "vendidos": "+500 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_989579-MLA115585960900_092026-V.webp",
     "link": "https://meli.la/2NsTU8m",
-    "porque": "Vira bancada extra de preparo, mesa de café e armário ao mesmo tempo; ideal para cozinha americana.",
+    "porque": "Bancada extra para preparar comida, mesa para o café e armário ao mesmo tempo: ideal para cozinha americana ou para dividir ambientes. Guarda louças e utensílios embaixo e deixa a bancada principal livre.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB78775015"
@@ -714,7 +713,7 @@ window.PRODUTOS = [
     "precoAntigo": "R$ 475,20",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_673248-MLB119644876838_112026-V.webp",
     "link": "https://meli.la/2moVVxD",
-    "porque": "Aparador e armário aéreo combinando para organizar louças, cantinho do café ou sala.",
+    "porque": "Aparador e armário aéreo combinando: montam um cantinho do café, organizam louças ou dão acabamento à sala. O armário em cima aproveita a parede e deixa o aparador livre para decorar.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU5895819468"
@@ -728,7 +727,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_695332-MLA118292636431_092026-V.webp",
     "link": "https://meli.la/1ANwYDW",
-    "porque": "Ventila e ilumina ao mesmo tempo, com controle remoto; bom para encarar o verão gastando pouco.",
+    "porque": "Ventila e ilumina ao mesmo tempo, com controle remoto para mudar a velocidade e a luz sem levantar da cama. O motor de 60 W gasta pouca energia, bom para atravessar o verão sem susto na conta de luz.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB66128181"
@@ -742,7 +741,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_611996-MLB107390212819_022026-V.webp",
     "link": "https://meli.la/2DtRWKn",
-    "porque": "Deixa a cozinha mais aconchegante e segura a claridade forte; linhão é fácil de lavar.",
+    "porque": "Deixa a cozinha mais aconchegante e segura o sol forte da tarde sem escurecer demais. O linhão é leve, fácil de lavar e seca rápido. Mede 2,00 x 1,50 m e tem estampa floral.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3917389198"
@@ -755,7 +754,7 @@ window.PRODUTOS = [
     "vendidos": "+100 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_980668-MLB81845867202_012025-V-tapete-sala-felpudo-peludo-rosa-bebe-redondo-60-cm.webp",
     "link": "https://meli.la/1EsCXyJ",
-    "porque": "Tapete macio e fofinho para quarto ou sala por menos de R$ 30.",
+    "porque": "Tapete felpudo e macio para pisar descalço ao lado da cama, no quarto das crianças ou num cantinho da sala. O formato redondo de 60 cm deixa o ambiente mais aconchegante e combina com decoração delicada.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB3413899399"
@@ -769,7 +768,7 @@ window.PRODUTOS = [
     "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_799382-MLA100027685329_122025-V.webp",
     "link": "https://meli.la/2cy58bG",
-    "porque": "Cancelamento ativo de ruído com Bluetooth, nota 4,8 e mais de 10 mil vendidos.",
+    "porque": "Cancelamento ativo de ruído: abafa o barulho do ônibus, do avião e da casa para você ouvir música ou trabalhar em paz. Conecta por Bluetooth e é confortável para usar por horas. Bom para estudo e home office.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB22616954"
@@ -783,7 +782,7 @@ window.PRODUTOS = [
     "vendidos": "+50mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_733302-MLA99505909882_112025-V.webp",
     "link": "https://meli.la/1wzHkns",
-    "porque": "Leva bebida gelada para praia, pesca e churrasco; mais de 50 mil vendidas, nota 4,8.",
+    "porque": "Bebida e comida geladas na praia, na pesca, no churrasco e na viagem de carro. Os 20 L levam latinhas e gelo para a turma, e a alça facilita carregar.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB39232292"
@@ -794,10 +793,10 @@ window.PRODUTOS = [
     "preco": "R$ 49,90",
     "precoAntigo": "R$ 78,90",
     "avaliacao": 4.6,
-    "vendidos": "+50mil vendidos",
+    "vendidos": "+10mil vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_996753-MLB89971829846_082025-V.webp",
     "link": "https://meli.la/1KawvCB",
-    "porque": "Cinco camisetas por menos de R$ 10 cada: tecido dry fit que seca rápido. Mais de 50 mil vendidos.",
+    "porque": "Cinco camisetas lisas de tecido dry fit, que seca rápido e não gruda no corpo: boas para academia, corrida e para o calor do dia a dia. Cores lisas combinam com tudo, para trabalho ou fim de semana.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU3813991240"
@@ -809,7 +808,7 @@ window.PRODUTOS = [
     "precoAntigo": "R$ 199,99",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_670872-MLB118910761195_102026-V.webp",
     "link": "https://meli.la/2jCRtti",
-    "porque": "Doze cuecas de marca em microfibra sem costura que não marca.",
+    "porque": "Doze cuecas boxer de microfibra sem costura: não marcam na roupa, não apertam e secam rápido. Com 12 peças, a gaveta fica resolvida por muito tempo. Confira a tabela de tamanhos no anúncio.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU5386521979"
@@ -823,7 +822,7 @@ window.PRODUTOS = [
     "vendidos": "+500 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_760222-MLB118963406599_102026-V-vestido-longo-feminino-soltinho-com-alcas-vero-moda-casual.webp",
     "link": "https://meli.la/1pU8cNR",
-    "porque": "Vestido leve e fresquinho para o verão, com alças e modelagem soltinha.",
+    "porque": "Vestido longo soltinho, leve e fresco para os dias quentes: vai bem na praia, num passeio ou no dia a dia. As alças finas e o tecido leve deixam o corpo respirar. Confira a tabela de medidas no anúncio.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB5237277476"
@@ -837,7 +836,7 @@ window.PRODUTOS = [
     "vendidos": "+1000 vendidos",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_820462-MLA120287034573_102026-V.webp",
     "link": "https://meli.la/2yKC2DF",
-    "porque": "Quatro andares e 14 ambientes com luzes LED: presente de Natal que rende horas de brincadeira.",
+    "porque": "Quatro andares com vários ambientes e luzinhas de LED: presente que rende horas de brincadeira e imaginação. Cabe num canto do quarto e reúne as crianças em volta. Confira a idade indicada no anúncio.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLB75496604"
@@ -845,11 +844,11 @@ window.PRODUTOS = [
   {
     "nome": "Patinete Elétrico Adulto XM068 Dobrável com Aplicativo",
     "categoria": "outros",
-    "preco": "R$ 1462,00",
-    "precoAntigo": "R$ 1899,00",
+    "preco": "R$ 1880,00",
+    "precoAntigo": "R$ 2999,00",
     "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_702016-MLB120492922900_112026-V.webp",
     "link": "https://meli.la/2s1xvsD",
-    "porque": "Dobra para guardar e se controla pelo aplicativo do celular; uma opção para trajetos curtos na cidade.",
+    "porque": "Para trajetos curtos na cidade sem depender de ônibus ou trânsito: dobra para levar no carro ou guardar em casa, e o aplicativo do celular mostra velocidade e bateria. Confira autonomia e peso máximo no anúncio.",
     "destaque": false,
     "falhas": 0,
     "idML": "MLBU5700040250"

@@ -231,6 +231,7 @@ body {
   .botao { font-size: 0.85rem; padding: 9px 8px; }
   .botao .onde { display: none; }
   .botao-guia { margin: -4px 10px 10px; font-size: 0.78rem; padding: 7px 6px; }
+  .card.sem-video .porque { display: -webkit-box; -webkit-line-clamp: 6; overflow: hidden; font-size: 0.78rem; line-height: 1.4; }
   .card-video { margin: 0 10px 8px; }
   .card-link-botao { margin: 0 10px 10px; }
   .ordem { font-size: 0.82rem; }
