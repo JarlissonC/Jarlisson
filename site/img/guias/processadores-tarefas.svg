@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="t">
+  <title id="t">Qual aparelho para qual tarefa: liquidificador para suco e vitamina, mixer para sopa na panela, processador para ralar e fatiar, mini processador para alho e cebola</title>
+  <rect width="720" height="250" rx="24" fill="#e6f2ef"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(95 0)">
+      <path d="M-24 40 h48 l-6 80 h-36 z" fill="#d7e9e5" stroke="#0b5d50" stroke-width="3"/><path d="M-21 70 h42 l-4 50 h-34 z" fill="#ff8fa3"/>
+      <rect x="-28" y="120" width="56" height="34" rx="8" fill="#2b2f36"/>
+      <text y="190" font-size="18" font-weight="700" fill="#0b5d50">Liquidificador</text>
+      <text y="212" font-size="14" fill="#4b5260">suco, vitamina,</text><text y="230" font-size="14" fill="#4b5260">massa de bolo</text>
+    </g>
+    <g transform="translate(275 0)">
+      <rect x="-12" y="30" width="24" height="70" rx="10" fill="#2b2f36"/><rect x="-4" y="98" width="8" height="40" fill="#9aa1ab"/>
+      <path d="M-40 120 h80 v26 a8 8 0 0 1 -8 8 h-64 a8 8 0 0 1 -8 -8 z" fill="#3a3f48"/><rect x="-40" y="118" width="80" height="8" fill="#f5c04a"/>
+      <text y="190" font-size="18" font-weight="700" fill="#0b5d50">Mixer</text>
+      <text y="212" font-size="14" fill="#4b5260">sopa e molho</text><text y="230" font-size="14" fill="#4b5260">direto na panela</text>
+    </g>
+    <g transform="translate(455 0)">
+      <rect x="-34" y="60" width="68" height="60" rx="10" fill="#d7e9e5" stroke="#0b5d50" stroke-width="3"/>
+      <circle cx="-10" cy="88" r="8" fill="#ff6b3d"/><circle cx="12" cy="96" r="7" fill="#f5a35a"/><circle cx="4" cy="78" r="6" fill="#7cc576"/>
+      <rect x="-38" y="120" width="76" height="34" rx="8" fill="#2b2f36"/>
+      <text y="190" font-size="18" font-weight="700" fill="#0b5d50">Processador</text>
+      <text y="212" font-size="14" fill="#4b5260">ralar, fatiar,</text><text y="230" font-size="14" fill="#4b5260">picar em quantidade</text>
+    </g>
+    <g transform="translate(630 0)">
+      <rect x="-22" y="90" width="44" height="40" rx="8" fill="#d7e9e5" stroke="#0b5d50" stroke-width="3"/>
+      <rect x="-22" y="76" width="44" height="16" rx="6" fill="#2b2f36"/>
+      <ellipse cx="0" cy="112" rx="10" ry="12" fill="#fff" stroke="#c9ccd1" stroke-width="2"/>
+      <rect x="-30" y="130" width="60" height="24" rx="6" fill="#cfe6e0"/>
+      <text y="190" font-size="18" font-weight="700" fill="#0b5d50">Mini processador</text>
+      <text y="212" font-size="14" fill="#4b5260">alho, cebola</text><text y="230" font-size="14" fill="#4b5260">e temperos</text>
+    </g>
+  </g>
+</svg>

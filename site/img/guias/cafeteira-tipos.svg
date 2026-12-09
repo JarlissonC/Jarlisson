@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="t">
+  <title id="t">Três tipos de cafeteira: de jarra para a família, individual para 1 ou 2 xícaras e de cápsula para variar a bebida</title>
+  <rect width="720" height="250" rx="24" fill="#fff7ef"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(120 0)">
+      <rect x="-40" y="40" width="80" height="22" rx="6" fill="#2b2f36"/><rect x="18" y="58" width="22" height="92" fill="#2b2f36"/>
+      <path d="M-34 90 h48 l-6 60 h-36 z" fill="#d7e9e5" stroke="#0b5d50" stroke-width="3"/><path d="M-30 120 h40 l-3 30 h-34 z" fill="#6b4226"/>
+      <rect x="-44" y="150" width="88" height="12" rx="4" fill="#2b2f36"/>
+      <text y="190" font-size="19" font-weight="700" fill="#0b5d50">De jarra</text>
+      <text y="212" font-size="14" fill="#4b5260">família, até 15 a 18 xícaras</text>
+      <text y="232" font-size="14" fill="#4b5260">café coado, gasta pouco</text>
+    </g>
+    <g transform="translate(360 0)">
+      <rect x="-40" y="52" width="80" height="24" rx="8" fill="#b3261e"/><rect x="-40" y="72" width="22" height="78" fill="#2b2f36"/>
+      <path d="M-12 110 h26 v26 a8 8 0 0 1 -8 8 h-10 a8 8 0 0 1 -8 -8 z" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+      <path d="M18 110 h22 v26 a8 8 0 0 1 -8 8 h-6 a8 8 0 0 1 -8 -8 z" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+      <rect x="-44" y="150" width="88" height="12" rx="4" fill="#2b2f36"/>
+      <text y="190" font-size="19" font-weight="700" fill="#0b5d50">Individual</text>
+      <text y="212" font-size="14" fill="#4b5260">1 ou 2 pessoas</text>
+      <text y="232" font-size="14" fill="#4b5260">café coado direto na caneca</text>
+    </g>
+    <g transform="translate(600 0)">
+      <path d="M-30 40 h60 l10 110 h-80 z" fill="#2b2f36"/><circle cx="0" cy="66" r="10" fill="#ff6b3d"/>
+      <path d="M-12 112 h24 v22 a6 6 0 0 1 -6 6 h-12 a6 6 0 0 1 -6 -6 z" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+      <rect x="-44" y="150" width="88" height="12" rx="4" fill="#2b2f36"/>
+      <text y="190" font-size="19" font-weight="700" fill="#0b5d50">De cápsula</text>
+      <text y="212" font-size="14" fill="#4b5260">expresso, cappuccino, chá</text>
+      <text y="232" font-size="14" fill="#4b5260">1 bebida por vez, custa mais</text>
+    </g>
+  </g>
+</svg>
