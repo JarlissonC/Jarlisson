@@ -64,9 +64,12 @@
   // Guias de compra: card do tipo ganha o botão "Ver guia" (sem mexer em produtos.js)
   var GUIAS = [
     { url: "qual-air-fryer-comprar.html", re: /air ?fryer/i },
-    { url: "qual-jogo-de-panelas-comprar.html", re: /jogo de panelas|panela de press[aã]o|utens[ií]lios de silicone/i },
+    { url: "qual-jogo-de-panelas-comprar.html", re: /jogo de panelas|panela de press[aã]o/i },
     { url: "qual-cafeteira-comprar.html", re: /cafeteira/i },
-    { url: "liquidificador-mixer-ou-processador.html", re: /liquidificador|^mixer|processador/i }
+    { url: "liquidificador-mixer-ou-processador.html", re: /liquidificador|^mixer|processador/i },
+    { url: "aspirador-robo-ou-mop.html", re: /aspirador|extratora|\bmop\b/i },
+    { url: "como-organizar-a-cozinha.html", re: /potes? de vidro|organizadores de acr|escorredor|estante multiuso/i },
+    { url: "utensilios-que-poupam-tempo.html", re: /utens[ií]lios de silicone|fatiador|mandolin|t[áa]bua de corte|afiador/i }
   ];
   function guiaDe(p) {
     for (var i = 0; i < GUIAS.length; i++) if (GUIAS[i].re.test(p.nome || "")) return GUIAS[i];
