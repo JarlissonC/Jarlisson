@@ -61,6 +61,16 @@
     return itens.map(function (x) { return x.p; });
   }
 
+  // Guias de compra: card do tipo ganha o botão "Ver guia" (sem mexer em produtos.js)
+  var GUIAS = [
+    { url: "qual-air-fryer-comprar.html", re: /air ?fryer/i },
+    { url: "qual-jogo-de-panelas-comprar.html", re: /jogo de panelas|panela de press[aã]o|utens[ií]lios de silicone/i }
+  ];
+  function guiaDe(p) {
+    for (var i = 0; i < GUIAS.length; i++) if (GUIAS[i].re.test(p.nome || "")) return GUIAS[i];
+    return null;
+  }
+
   function render() {
     var itens = lista();
     var termo = busca.value.trim();
@@ -100,7 +110,9 @@
             (p.porque ? '<p class="porque">' + esc(p.porque) + "</p>" : "") +
             '<span class="botao' + (ok ? "" : " desativado") + '">' + (ok ? "Ver oferta<span class=\"onde\"> no Mercado Livre</span>" : "Link em breve") + "</span>" +
           "</div>" +
-        fecha + "</article>"
+        fecha +
+        (guiaDe(p) ? '<a class="botao-guia" href="' + guiaDe(p).url + '" data-produto="' + esc(p.nome) + '">📘 Ver guia de compra</a>' : "") +
+        "</article>"
       );
     }).join("");
   }
@@ -118,6 +130,10 @@
 
   // Registra o clique em "Ver oferta" no Google Ads e no Pixel do Meta (sem dados pessoais)
   grade.addEventListener("click", function (e) {
+    var g = e.target.closest && e.target.closest("a.botao-guia");
+    if (g && typeof window.fbq === "function") {
+      window.fbq("trackCustom", "CliqueGuia", { content_name: g.getAttribute("data-produto"), guia: g.getAttribute("href") });
+    }
     var a = e.target.closest && e.target.closest("a.card-link");
     if (!a) return;
     var p = (window.PRODUTOS || []).filter(function (x) { return x.link === a.getAttribute("href"); })[0];
