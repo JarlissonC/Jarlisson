@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t">
-  <title id="t">Robô do Achadinhos ao lado de uma air fryer, com batata frita pronta em 15 minutos</title>
+  <title id="t">Robô do Achadinhos apresentando a air fryer, com batata frita pronta em 15 minutos</title>
   <rect width="720" height="320" rx="24" fill="#e6f2ef"/>
   <circle cx="610" cy="70" r="90" fill="#fff7ef"/>
   <rect x="0" y="272" width="720" height="48" fill="#cfe6e0"/>
@@ -29,18 +29,8 @@
     <path d="M38 0 Q80 -20 108 -40" stroke="#0b5d50" stroke-width="10" fill="none" stroke-linecap="round"/>
     <path d="M-38 0 Q-60 20 -58 40" stroke="#0b5d50" stroke-width="10" fill="none" stroke-linecap="round"/>
   </g>
-  <g>
-    <path d="M370 88 q-14 -16 0 -32 q14 -16 0 -32" stroke="#9fb9b3" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M410 82 q-14 -16 0 -32 q14 -16 0 -32" stroke="#9fb9b3" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <rect x="320" y="100" width="150" height="172" rx="30" fill="#2b2f36"/>
-    <circle cx="395" cy="128" r="14" fill="#4a505a" stroke="#ff6b3d" stroke-width="4"/>
-    <rect x="335" y="160" width="120" height="96" rx="18" fill="#3a3f48"/>
-    <rect x="370" y="196" width="50" height="14" rx="7" fill="#1f2328"/>
-    <rect x="330" y="266" width="20" height="8" rx="3" fill="#1f2328"/>
-    <rect x="440" y="266" width="20" height="8" rx="3" fill="#1f2328"/>
-  </g>
-  <g transform="translate(560 240)">
-    <ellipse cx="0" cy="22" rx="82" ry="18" fill="#fff" stroke="#0b5d50" stroke-width="4"/>
+  <g transform="translate(640 250)">
+    <ellipse cx="0" cy="22" rx="66" ry="15" fill="#fff" stroke="#0b5d50" stroke-width="4"/>
     <g fill="#f5c04a" stroke="#d99a1c" stroke-width="2">
       <rect x="-50" y="-6" width="12" height="40" rx="3" transform="rotate(-22 -44 14)"/>
       <rect x="-30" y="-14" width="12" height="44" rx="3" transform="rotate(-8 -24 8)"/>
@@ -49,7 +39,7 @@
       <rect x="28" y="-4" width="12" height="36" rx="3" transform="rotate(26 34 14)"/>
     </g>
   </g>
-  <g transform="translate(560 110)">
+  <g transform="translate(632 92)">
     <rect x="-80" y="-34" width="160" height="62" rx="20" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
     <path d="M-20 28 L-34 52 L0 28 Z" fill="#fff" stroke="#0b5d50" stroke-width="3" stroke-linejoin="round"/>
     <rect x="-22" y="26" width="24" height="5" fill="#fff"/>

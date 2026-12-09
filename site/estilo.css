@@ -163,6 +163,12 @@ body {
 .guia-botao { display: inline-block; background: var(--marca); color: #fff; text-decoration: none; padding: 9px 16px; border-radius: 6px; font-weight: 600; font-size: 0.92rem; }
 .guia-botao:hover { background: var(--marca-escura); }
 .guia-botao.desativado { background: #c8ccd6; }
+.guia-hero { position: relative; margin: 14px 0; aspect-ratio: 720 / 320; }
+.guia-hero-fundo { display: block; width: 100%; height: 100%; border-radius: 16px; }
+.guia-hero-foto { position: absolute; left: 40%; top: 8%; width: 36%; height: 84%; background: #fff; border-radius: 14px; box-shadow: 0 8px 24px rgba(11,93,80,.18); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 6px 4px; text-decoration: none; }
+.guia-hero-foto img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+.guia-hero-foto span { font-size: clamp(0.62rem, 1.6vw, 0.8rem); font-weight: 700; color: var(--marca); text-align: center; line-height: 1.2; padding-top: 2px; }
+.guia-hero-foto:hover { box-shadow: 0 10px 28px rgba(11,93,80,.28); }
 .guia-ilustra { display: block; width: 100%; height: auto; margin: 14px 0; border-radius: 16px; }
 .guia .gancho { font-size: 1.08rem; color: #2e343b; }
 .guia-produto .rotina { margin: 6px 0; }
