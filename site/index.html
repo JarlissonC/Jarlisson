@@ -156,7 +156,8 @@
     </div>
   </footer>
 
-  <script src="produtos.js?v=202612090739"></script>
+  <!-- produtos.js muda todo dia (rotina das 07:00): a versão do dia evita preço velho em cache, sem a rotina precisar mexer nesta página -->
+  <script>document.write('<script src="produtos.js?v=' + new Date().toISOString().slice(0, 10).replace(/-/g, "") + '"><\/script>');</script>
   <script src="app.js?v=202612090545"></script>
 </body>
 </html>
