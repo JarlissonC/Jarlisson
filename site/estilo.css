@@ -166,6 +166,9 @@ body {
 .guia-ilustra { display: block; width: 100%; height: auto; margin: 14px 0; border-radius: 16px; }
 .guia .gancho { font-size: 1.08rem; color: #2e343b; }
 .guia-produto .rotina { margin: 6px 0; }
+.pratica-titulo { margin: 10px 0 4px; }
+.guia .pratica { list-style: none; padding-left: 0; margin: 4px 0 8px; }
+.guia .pratica li { padding: 6px 0 6px 12px; border-left: 3px solid var(--marca-clara); margin-bottom: 6px; }
 .ficha { margin: 10px 0; border: 1px solid var(--borda); border-radius: 8px; background: #fafbfb; }
 .ficha summary { cursor: pointer; padding: 8px 12px; font-weight: 600; color: var(--marca); font-size: 0.92rem; }
 .ficha dl { display: grid; grid-template-columns: minmax(90px, 40%) 1fr; gap: 4px 14px; margin: 0; padding: 4px 12px 12px; font-size: 0.86rem; }
