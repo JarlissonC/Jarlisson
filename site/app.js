@@ -79,6 +79,12 @@
     MLB17003267: "RmA5WKjFzjk", MLB24237358: "-ZZWNj1BbcY", MLB22511808: "bxPuN6ARn4U",
     MLB26797982: "ntRuIyikL-o", MLB47285674: "Eudhzudj68Q"
   };
+  // Reviews de produto (idML -> página). Fica aqui, fora do produtos.js, para a rotina não apagar.
+  var REVIEWS = {
+    MLB22530387: "review-air-fryer-mondial-4l.html",
+    MLB17003267: "review-dolce-gusto-genio-s-plus.html",
+    MLB22511808: "review-aspirador-wap-high-speed-plus.html"
+  };
   function videoDe(p) { var v = VIDEOS[p.idML]; return v && /^[\w-]{11}$/.test(v) ? v : null; }
   function guiaDe(p) {
     for (var i = 0; i < GUIAS.length; i++) if (GUIAS[i].re.test(p.nome || "")) return GUIAS[i];
@@ -131,6 +137,7 @@
             '<img src="https://i.ytimg.com/vi/' + vid + '/mqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">' +
             '<span class="card-video-icone" aria-hidden="true">▶</span><span class="card-video-txt">Vídeo do fabricante</span></button></div>' +
           (ok ? '<a class="card-link card-link-botao" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener">' + botao + "</a>" : '<div class="card-link-botao">' + botao + "</div>") : "") +
+        (REVIEWS[p.idML] ? '<a class="botao-review" href="' + REVIEWS[p.idML] + '" data-produto="' + esc(p.nome) + '">⭐ Ler o review completo</a>' : "") +
         (guiaDe(p) ? '<a class="botao-guia" href="' + guiaDe(p).url + '" data-produto="' + esc(p.nome) + '">📘 Ver guia de compra</a>' : "") +
         "</article>"
       );
@@ -166,6 +173,10 @@
     var g = e.target.closest && e.target.closest("a.botao-guia");
     if (g && typeof window.fbq === "function") {
       window.fbq("trackCustom", "CliqueGuia", { content_name: g.getAttribute("data-produto"), guia: g.getAttribute("href") });
+    }
+    var rv = e.target.closest && e.target.closest("a.botao-review");
+    if (rv && typeof window.fbq === "function") {
+      window.fbq("trackCustom", "CliqueReview", { content_name: rv.getAttribute("data-produto"), review: rv.getAttribute("href") });
     }
     var a = e.target.closest && e.target.closest("a.card-link");
     if (!a) return;

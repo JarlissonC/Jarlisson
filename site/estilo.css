@@ -272,3 +272,31 @@ body {
   .cadastro { grid-template-columns: 1fr; padding: 18px; }
   .cadastro-form { grid-template-columns: 1fr; }
 }
+
+/* ---------- Reviews de produto ---------- */
+.review-selo { display: inline-block; margin: 0 0 6px; background: var(--acento); color: #fff; font-weight: 700; font-size: 0.78rem; padding: 3px 10px; border-radius: 99px; }
+.veredito { border-left: 4px solid var(--marca); }
+.review-oferta { background: #fafbfb; align-items: center; }
+.review-garantia { font-size: 0.8rem; color: var(--suave); margin: 8px 0 0; }
+.placar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0 6px; }
+.placar div { background: var(--marca-clara); border-radius: 8px; padding: 10px; text-align: center; }
+.placar strong { display: block; font-size: 1.25rem; color: var(--marca); }
+.placar span { font-size: 0.78rem; color: #3f4650; }
+.fonte-nota, .fontes { font-size: 0.8rem; color: var(--suave); }
+.pros-contras { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0; }
+.pros-contras > div { border: 1px solid var(--borda); border-radius: 8px; padding: 10px 14px; }
+.pros-contras .pros { border-top: 4px solid var(--verde); }
+.pros-contras .contras { border-top: 4px solid var(--acento); }
+.pros-contras h3 { margin: 2px 0 4px; }
+.pros-contras ul { margin: 4px 0; padding-left: 18px; }
+.botao-review {
+  display: block; margin: -6px 14px 14px; text-align: center; background: var(--marca-clara); color: var(--marca);
+  padding: 8px 10px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; border: 1.5px solid var(--marca-clara);
+}
+.botao-review:hover { border-color: var(--marca); }
+.botao-review + .botao-guia { margin-top: -8px; }
+@media (max-width: 640px) {
+  .placar { grid-template-columns: repeat(2, 1fr); }
+  .pros-contras { grid-template-columns: 1fr; }
+  .botao-review { margin: -4px 10px 10px; font-size: 0.78rem; padding: 7px 6px; }
+}

@@ -24,3 +24,12 @@ Publicar: nada aqui vai para o ar sozinho. Qualquer mudança só é copiada para
 | `guia.js` | Preço do dia, clique em "Ver oferta" (Google Ads + Pixel) e vídeo do YouTube que só carrega ao clicar (youtube-nocookie). |
 | `img/guias/*.svg` | Ilustrações dos guias (feitas para o site, com o robô mascote). |
 | `robots.txt`, `sitemap.xml` | Para o Google achar as páginas. Ao criar um guia novo, acrescente a URL no sitemap. |
+
+## Reviews de produto (dez/2026)
+
+| Arquivo | O que faz |
+|---|---|
+| `review-*.html` | Review de um produto específico (veredito, "na prática", o que dizem os compradores, prós e contras, para quem é, presente, dicas, ficha, perguntas). Preço e nota vêm de `produtos.js` via `guia.js`, nunca fixos no texto. |
+| `../ferramentas/reviews/` | Modelo (`modelo.html`), dados de cada review (`dados/*.json`) e `gerar.py`, que monta as páginas. Não vai para a Hostinger. |
+
+Review novo: copie um JSON de `ferramentas/reviews/dados/`, escreva o conteúdo (texto próprio, sem copiar comentários de terceiros, com fonte e data), rode `python3 ferramentas/reviews/gerar.py`, acrescente a URL no `sitemap.xml`, o par `idML: arquivo` na lista `REVIEWS` do `app.js` (cria o botão "⭐ Ler o review completo" no card) e o link na seção "Reviews sinceros" do `index.html`.

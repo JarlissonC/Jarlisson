@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{titulo}} | Achadinhos</title>
+  <meta name="description" content="{{descricao}}">
+  <link rel="canonical" href="https://qidinamico.com.br/{{arquivo}}">
+  <meta name="theme-color" content="#0b5d50">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/icone/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Achadinhos casa & cozinha">
+  <meta property="og:title" content="{{titulo}}">
+  <meta property="og:description" content="{{descricao}}">
+  <meta property="og:url" content="https://qidinamico.com.br/{{arquivo}}">
+  <meta property="og:image" content="{{imagem}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="estilo.css?v={{versao_css}}">
+  <script type="application/ld+json">
+{{jsonld}}
+  </script>
+  <!-- Google tag (Google Ads): mede o clique em "Ver oferta" -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17866222394"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17866222394');
+  </script>
+  <!-- Pixel do Meta (Facebook/Instagram) -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '29478210728456690');
+    fbq('track', 'PageView');
+  </script>
+</head>
+<body data-guia="review {{nome_curto}}">
+  <header class="topo">
+    <div class="container topo-inner">
+      <a class="marca" href="./" aria-label="Achadinhos, página inicial"><span class="marca-icone" aria-hidden="true">🏷️</span> <span class="marca-nome">Achadinhos<b>.</b></span> <small>casa &amp; cozinha</small></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="migalhas" aria-label="Você está em"><a href="./">Início</a> › Reviews › {{nome_curto}}</nav>
+
+    <article class="texto guia review">
+      <p class="review-selo">⭐ Review Achadinhos</p>
+      <h1>{{h1}}</h1>
+      <p class="assinatura">Por Equipe Achadinhos · atualizado em {{data_br}}</p>
+      <div class="guia-hero">
+        <img class="guia-hero-fundo" src="img/guias/{{hero_svg}}" alt="{{hero_alt}}" width="720" height="320">
+        <a class="guia-hero-foto" href="#oferta"><img src="{{imagem}}" alt="{{nome_produto}}" referrerpolicy="no-referrer"><span>{{nome_curto}}</span></a>
+      </div>
+      <p class="gancho">{{gancho}}</p>
+      <p class="aviso" role="note"><strong>Transparência:</strong> este site participa do programa de afiliados do Mercado Livre. Se você comprar pelos nossos links, podemos receber uma comissão, sem custo extra para você. Isso não muda a nossa opinião: contamos também os defeitos e para quem este produto <em>não</em> serve.</p>
+
+      <div class="resumo veredito">
+        <p><strong>Nosso veredito em 1 minuto:</strong></p>
+{{veredito}}
+      </div>
+
+{{caixa_produto_topo}}
+
+      <p><strong>Como fizemos esta análise:</strong> {{como_fizemos}} Não copiamos comentários: o resumo das opiniões abaixo é nosso. Quando algo é estimativa nossa, a gente avisa.</p>
+
+      <h2>{{titulo_pratica}}</h2>
+      <p>Cada número da ficha técnica, traduzido no que muda no seu dia a dia. A ficha completa está no fim da página.</p>
+      <ul class="pratica">
+{{pratica}}
+      </ul>
+{{video}}
+
+      <h2>O que os compradores dizem</h2>
+      <div class="placar" role="group" aria-label="Avaliações no Mercado Livre">
+        <div><strong>{{nota}}</strong><span>nota média de 5</span></div>
+        <div><strong>{{total}}</strong><span>avaliações</span></div>
+        <div><strong>{{pct45}} de 100</strong><span>deram 4 ou 5 estrelas</span></div>
+        <div><strong>{{pct12}}</strong><span>deram 1 ou 2 estrelas</span></div>
+      </div>
+      <h3>👍 O que mais elogiam</h3>
+      <ul>
+{{elogios}}
+      </ul>
+      <h3>👎 O que mais reclamam</h3>
+      <ul>
+{{reclamacoes}}
+      </ul>
+      <p class="fonte-nota">Fonte: avaliações de compradores no anúncio do Mercado Livre, lidas em {{data_br}}. Percentuais arredondados. Resumo feito pela nossa equipe.</p>
+
+      <h2>Prós e contras</h2>
+      <div class="pros-contras">
+        <div class="pros"><h3>✅ Prós</h3><ul>
+{{pros}}
+        </ul></div>
+        <div class="contras"><h3>⚠️ Contras</h3><ul>
+{{contras}}
+        </ul></div>
+      </div>
+
+      <h2>Para quem é (e para quem não é)</h2>
+      <div class="pros-contras">
+        <div class="pros"><h3>👌 É para você se…</h3><ul>
+{{para_quem}}
+        </ul></div>
+        <div class="contras"><h3>🙅 Melhor outro se…</h3><ul>
+{{nao_para_quem}}
+        </ul></div>
+      </div>
+      <p>{{alternativas}}</p>
+
+      <h2>🎁 Vale como presente?</h2>
+      <p>{{presente}}</p>
+
+      <h2>{{titulo_dicas}}</h2>
+      <ul>
+{{dicas}}
+      </ul>
+
+      <details class="ficha" open>
+        <summary>📋 Ficha técnica</summary>
+        <dl>{{ficha}}<dd class="fonte">{{fonte_ficha}}</dd></dl>
+      </details>
+
+      <h2>Perguntas rápidas</h2>
+{{faq}}
+
+{{caixa_produto_fim}}
+
+      <p class="fontes"><strong>Fontes:</strong> {{fontes}}</p>
+      <p>Mais conteúdo: <a href="{{guia_url}}">{{guia_nome}}</a> · <a href="./">todos os achadinhos</a></p>
+    </article>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><b>Achadinhos</b> · casa &amp; cozinha · © <span id="ano"></span> · <a href="privacidade.html">Política de privacidade</a> · <a href="mailto:atendimento@qidinamico.com.br">atendimento@qidinamico.com.br</a></p>
+      <p class="rodape-pequeno">Mercado Livre é marca de seus respectivos donos. Este site é independente e não é operado pelo Mercado Livre.</p>
+    </div>
+  </footer>
+
+  <script src="produtos.js?v={{versao_produtos}}"></script>
+  <script src="guia.js?v={{versao_guia}}"></script>
+</body>
+</html>
