@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversor de forno para air fryer: tempo e temperatura | Achadinhos</title>
+  <meta name="description" content="Receita de forno na air fryer: digite a temperatura e o tempo e veja na hora quanto fica (ex.: 180 °C por 40 min vira 160 °C por 32 min). Com tabela de batata, frango, pão de queijo e bolo.">
+  <link rel="canonical" href="https://qidinamico.com.br/conversor-forno-air-fryer.html">
+  <meta name="theme-color" content="#0b5d50">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/img/icone/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Achadinhos casa & cozinha">
+  <meta property="og:title" content="Conversor de forno para air fryer: quanto tempo e qual temperatura?">
+  <meta property="og:description" content="Digite a temperatura e o tempo da receita de forno e veja na hora quanto fica na air fryer.">
+  <meta property="og:url" content="https://qidinamico.com.br/conversor-forno-air-fryer.html">
+  <link rel="stylesheet" href="estilo.css?v=202612090310">
+  <style>
+    .conv { background: var(--marca-clara); border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+    .conv-campos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .conv label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 4px; }
+    .conv input { width: 100%; font: inherit; font-size: 1.25rem; padding: 10px 12px; border: 2px solid #b9d6cf; border-radius: 10px; background: #fff; color: var(--texto); }
+    .conv input:focus { outline: none; border-color: var(--marca); }
+    .conv-atalhos { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+    .conv-atalhos button { font: inherit; font-size: 0.85rem; background: #fff; border: 1px solid #b9d6cf; border-radius: 999px; padding: 5px 11px; cursor: pointer; color: var(--texto); }
+    .conv-atalhos button:hover { border-color: var(--marca); }
+    .conv-res { background: #fff; border-radius: 12px; padding: 14px 16px; margin-top: 14px; border-left: 6px solid var(--marca); }
+    .conv-res .grande { font-size: 1.6rem; font-weight: 700; color: var(--marca); margin: 0; line-height: 1.25; }
+    .conv-res p { margin: 6px 0 0; }
+    .conv-res .alerta { color: #9a3b12; }
+    .cta-guia { display: block; border: 2px solid var(--marca); border-radius: 12px; padding: 14px 16px; margin: 22px 0; text-decoration: none; color: var(--texto); background: #fff; }
+    .cta-guia strong { color: var(--marca); font-size: 1.05rem; }
+    .cta-guia span { display: block; font-size: 0.92rem; color: #3f4650; margin-top: 2px; }
+    .guia td.af { font-weight: 600; color: var(--marca); }
+    .guia h1 { font-size: 1.55rem; line-height: 1.25; }
+    @media (max-width: 330px) { .conv-campos { grid-template-columns: 1fr; } }
+    @media (max-width: 420px) { .guia table { font-size: 0.82rem; } .texto.guia { padding: 18px 16px; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Conversor de forno para air fryer",
+        "url": "https://qidinamico.com.br/conversor-forno-air-fryer.html",
+        "description": "Converte o tempo e a temperatura de uma receita de forno para a air fryer: cerca de 20 °C a menos e 20% menos tempo.",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Qualquer navegador",
+        "inLanguage": "pt-BR",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+        "publisher": { "@type": "Organization", "name": "Achadinhos casa & cozinha", "url": "https://qidinamico.com.br/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://qidinamico.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Conversor de forno para air fryer", "item": "https://qidinamico.com.br/conversor-forno-air-fryer.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Como converter uma receita de forno para a air fryer?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use cerca de 20 °C a menos e 20% menos tempo. Exemplo: 180 °C por 40 minutos no forno vira 160 °C por 32 minutos na air fryer. Confira a comida a partir de dois terços do tempo." } },
+          { "@type": "Question", "name": "Por que a air fryer precisa de menos temperatura e menos tempo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A câmara é bem menor e um ventilador joga o ar quente direto na comida, então ela doura mais rápido. Na mesma temperatura do forno, a parte de fora queima antes de o meio cozinhar." } },
+          { "@type": "Question", "name": "E se a receita pede 220 °C ou mais?",
+            "acceptedAnswer": { "@type": "Answer", "text": "As air fryers mais vendidas vão até 200 °C. Use 200 °C, aplique os 20% a menos no tempo e olhe a comida alguns minutos antes do fim." } },
+          { "@type": "Question", "name": "Precisa pré-aquecer a air fryer?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Para bolo, pão e massa que cresce, ajuda: 3 a 5 minutos vazia, na temperatura da receita. Para batata, congelados e carnes, dá para colocar direto e somar 1 ou 2 minutos." } },
+          { "@type": "Question", "name": "Posso usar a mesma forma do forno?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Só se ela couber no cesto com uns 2 cm de folga em volta, para o ar circular. Forma pequena de alumínio, vidro temperado ou silicone funciona bem." } },
+          { "@type": "Question", "name": "O congelado já traz o tempo de air fryer na embalagem. Uso o conversor?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Não. Quando a embalagem informa tempo e temperatura para air fryer, siga a embalagem. O conversor é para receitas que só trazem o modo forno." } },
+          { "@type": "Question", "name": "O bolo queimou por fora e ficou cru por dentro. O que fazer?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A temperatura estava alta para o tamanho da forma. Na próxima, baixe mais 10 °C, deixe alguns minutos a mais e, se dourar cedo, cubra com papel-alumínio bem preso na forma." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Google tag (Google Ads): mede o clique em "Ver oferta" -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17866222394"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17866222394');
+  </script>
+  <!-- Pixel do Meta (Facebook/Instagram) -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '29478210728456690');
+    fbq('track', 'PageView');
+  </script>
+</head>
+<body data-guia="conversor forno air fryer">
+  <header class="topo">
+    <div class="container topo-inner">
+      <a class="marca" href="./" aria-label="Achadinhos, página inicial"><span class="marca-icone" aria-hidden="true">🏷️</span> <span class="marca-nome">Achadinhos<b>.</b></span> <small>casa &amp; cozinha</small></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="migalhas" aria-label="Você está em"><a href="./">Início</a> › Ferramentas › Conversor de forno para air fryer</nav>
+
+    <article class="texto guia">
+      <h1>Conversor de forno para air fryer: quanto tempo e qual temperatura?</h1>
+      <p class="assinatura">Por Equipe Achadinhos · atualizado em 09/12/2026</p>
+      <p class="gancho">Achou uma receita boa, mas ela só fala em forno? Digite o que a receita pede e o robô faz a conta para a air fryer.</p>
+
+      <section class="conv" aria-labelledby="conv-titulo">
+        <h2 id="conv-titulo" style="margin-top:0;font-size:1.1rem">🤖 Na receita de forno está escrito:</h2>
+        <div class="conv-campos">
+          <div>
+            <label for="c-temp">Temperatura (°C)</label>
+            <input id="c-temp" type="number" inputmode="numeric" min="100" max="300" step="5" value="180">
+          </div>
+          <div>
+            <label for="c-tempo">Tempo (minutos)</label>
+            <input id="c-tempo" type="number" inputmode="numeric" min="1" max="300" step="1" value="40">
+          </div>
+        </div>
+        <div class="conv-atalhos" aria-label="Exemplos rápidos">
+          <button type="button" data-t="220" data-m="30">🍟 Batata</button>
+          <button type="button" data-t="200" data-m="50">🍗 Frango em pedaços</button>
+          <button type="button" data-t="180" data-m="30">🧀 Pão de queijo</button>
+          <button type="button" data-t="180" data-m="40">🎂 Bolo</button>
+        </div>
+        <div class="conv-res" id="c-res" aria-live="polite">
+          <p class="grande">Na air fryer: 160 °C por 32 min</p>
+          <p>Dê uma olhada a partir de <strong>21 min</strong> e, se tiver pedaços, sacuda o cesto na metade do tempo.</p>
+        </div>
+      </section>
+
+      <p class="aviso" role="note"><strong>Transparência:</strong> este site participa do programa de afiliados do Mercado Livre. Se você comprar pelos nossos links, podemos receber uma comissão, sem custo extra para você. O conversor é grátis e não pede nenhum dado seu.</p>
+
+      <h2>A regra que o conversor usa</h2>
+      <img class="guia-ilustra" src="img/guias/hero-conversor.svg" alt="Robô do Achadinhos mostra: forno a 180 °C por 40 minutos vira air fryer a 160 °C por 32 minutos" width="720" loading="lazy">
+      <p>Air fryer é um forninho pequeno com ventilador: o ar quente bate direto na comida, então ela doura mais rápido. Por isso a conta é:</p>
+      <div class="resumo">
+        <p>🌡️ <strong>Temperatura:</strong> cerca de <strong>20 °C a menos</strong> que no forno.</p>
+        <p>⏱️ <strong>Tempo:</strong> cerca de <strong>20% a menos</strong> (40 min vira 32 min).</p>
+        <p>👀 <strong>Confira</strong> a partir de dois terços do tempo: cada aparelho esquenta de um jeito.</p>
+      </div>
+      <p>É uma <strong>aproximação</strong>, não uma medida exata. A mesma regra aparece no <a href="https://www.receiteria.com.br/dicas/airfryer-ou-forno/" target="_blank" rel="noopener">Receiteria (Thays Pretti, 06/07/2026)</a>, que recomenda baixar 20 °C e 20% do tempo, e no <a href="https://www.cuisinart.com/the-air-fryer-conversion-chart.html" target="_blank" rel="noopener">guia de conversão da Cuisinart</a>, fabricante de air fryers, que fala em uns 14 °C (25 °F) e 20% a menos para assados. Consultados em 09/12/2026.</p>
+      <p>Dois limites que o conversor respeita: ele não sugere mais que <strong>200 °C</strong>, o máximo das air fryers mais vendidas (todas as do nosso guia vão de 80 a 200 °C), nem menos que <strong>120 °C</strong>, porque abaixo disso a receita de forno raramente é de assar.</p>
+
+      <h2>Tabela pronta: receitas comuns do forno para a air fryer</h2>
+      <p>Tempos de forno de referência, convertidos pela mesma regra. Se a sua receita fala outro tempo, use o conversor lá em cima.</p>
+      <table>
+        <thead><tr><th>Comida</th><th>No forno</th><th>Na air fryer</th></tr></thead>
+        <tbody>
+          <tr><td>🍟 Batata palito congelada</td><td>220 °C · 30 min</td><td class="af">200 °C · 24 min</td></tr>
+          <tr><td>🍗 Coxa e sobrecoxa de frango</td><td>200 °C · 50 min</td><td class="af">180 °C · 40 min</td></tr>
+          <tr><td>🍗 Asinha de frango</td><td>200 °C · 40 min</td><td class="af">180 °C · 32 min</td></tr>
+          <tr><td>🧀 Pão de queijo congelado</td><td>180 °C · 30 min</td><td class="af">160 °C · 24 min</td></tr>
+          <tr><td>🎂 Bolo simples (forma pequena)</td><td>180 °C · 40 min</td><td class="af">160 °C · 32 min</td></tr>
+          <tr><td>🥕 Legumes assados</td><td>200 °C · 30 min</td><td class="af">180 °C · 24 min</td></tr>
+          <tr><td>🍤 Empanados e nuggets</td><td>200 °C · 20 min</td><td class="af">180 °C · 16 min</td></tr>
+          <tr><td>🐟 Filé de peixe</td><td>200 °C · 25 min</td><td class="af">180 °C · 20 min</td></tr>
+        </tbody>
+      </table>
+      <p>Batata e empanados: sacuda o cesto na metade. Frango: o ponto certo é quando o suco sai claro ao furar a parte mais grossa.</p>
+
+      <h2>Bolo na air fryer: o truque da forma</h2>
+      <p>O bolo precisa de uma forma que caiba no cesto com uns 2 cm de folga em volta, para o ar passar. Numa air fryer de 4 L, uma forma quadrada de 19 cm resolve, e ainda serve para segurar a gordura do frango.</p>
+      <section class="guia-produto" data-produto="MLB6208482258">
+        <img src="https://http2.mlstatic.com/D_Q_NP_2X_845092-MLB105513152188_012026-V-forma-de-silicone-quadrada-p-airfryer-19cm-fritadeira-4-6l.webp" alt="Forma de silicone quadrada 19 cm para air fryer" loading="lazy" referrerpolicy="no-referrer">
+        <div>
+          <h3>Forma de silicone quadrada 19 cm</h3>
+          <p class="rotina">Feita para cestos quadrados de 4 a 6 litros. Serve para bolo, pudim e para forrar o cesto. Vai também ao micro-ondas.</p>
+          <ul>
+            <li><strong>Pontos de atenção:</strong> confira se o seu cesto é quadrado e tem pelo menos 19 cm por dentro.</li>
+          </ul>
+          <p class="guia-preco">Carregando preço de hoje…</p>
+          <a class="guia-botao" href="https://meli.la/1SAisRJ" target="_blank" rel="sponsored noopener">Ver oferta no Mercado Livre</a>
+        </div>
+      </section>
+
+      <a class="cta-guia" href="qual-air-fryer-comprar.html">
+        <strong>Ainda vai comprar a sua air fryer? →</strong>
+        <span>Veja quantos litros servem para a sua casa e 3 modelos comparados, com prós e contras, no nosso guia.</span>
+      </a>
+
+      <h2>Perguntas rápidas</h2>
+      <h3>Como converter uma receita de forno para a air fryer?</h3>
+      <p>Use cerca de 20 °C a menos e 20% menos tempo. Exemplo: 180 °C por 40 minutos no forno vira 160 °C por 32 minutos na air fryer. Confira a comida a partir de dois terços do tempo.</p>
+      <h3>Por que a air fryer precisa de menos temperatura e menos tempo?</h3>
+      <p>A câmara é bem menor e um ventilador joga o ar quente direto na comida, então ela doura mais rápido. Na mesma temperatura do forno, a parte de fora queima antes de o meio cozinhar.</p>
+      <h3>E se a receita pede 220 °C ou mais?</h3>
+      <p>As air fryers mais vendidas vão até 200 °C. Use 200 °C, aplique os 20% a menos no tempo e olhe a comida uns minutos antes do fim. O conversor já faz isso e avisa.</p>
+      <h3>Precisa pré-aquecer?</h3>
+      <p>Para bolo, pão e massa que cresce, ajuda: 3 a 5 minutos vazia, na temperatura da receita. Para batata, congelados e carnes, dá para colocar direto e somar 1 ou 2 minutos.</p>
+      <h3>Posso usar a mesma forma do forno?</h3>
+      <p>Só se ela couber no cesto com uns 2 cm de folga em volta. Forma pequena de alumínio, vidro temperado ou silicone funciona bem.</p>
+      <h3>O congelado já traz o tempo de air fryer na embalagem. Uso o conversor?</h3>
+      <p>Não. Quando a embalagem informa tempo e temperatura para air fryer, siga a embalagem. O conversor é para receitas que só trazem o modo forno.</p>
+      <h3>O bolo queimou por fora e ficou cru por dentro. O que fazer?</h3>
+      <p>A temperatura estava alta para o tamanho da forma. Na próxima, baixe mais 10 °C, deixe alguns minutos a mais e, se dourar cedo, cubra com papel-alumínio bem preso na forma (folha solta pode voar até a resistência; veja <a href="qual-air-fryer-comprar.html">as regras do alumínio no nosso guia</a>).</p>
+      <h3>Dá para fazer a receita inteira de uma vez?</h3>
+      <p>Depende do tamanho. Comida amontoada não fica crocante: numa de 4 L, cabe uma porção para 2 a 3 pessoas numa camada só. Se a receita é para a família toda, faça em duas levas ou veja <a href="qual-air-fryer-comprar.html">qual tamanho de air fryer serve para você</a>.</p>
+
+      <p>Quer ver mais? <a href="./">Todos os achadinhos de casa e cozinha</a> · <a href="qual-air-fryer-comprar.html">Guia: qual air fryer comprar</a> · <a href="qual-jogo-de-panelas-comprar.html">Guia: qual jogo de panelas comprar</a></p>
+    </article>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><b>Achadinhos</b> · casa &amp; cozinha · © <span id="ano"></span> · <a href="privacidade.html">Política de privacidade</a> · <a href="mailto:atendimento@qidinamico.com.br">atendimento@qidinamico.com.br</a></p>
+      <p class="rodape-pequeno">Mercado Livre é marca de seus respectivos donos. Este site é independente e não é operado pelo Mercado Livre.</p>
+    </div>
+  </footer>
+
+  <script>
+  // Conversor: 20 °C a menos (entre 120 e 200 °C) e 20% menos tempo. Roda só no navegador; nada é enviado.
+  (function () {
+    var t = document.getElementById("c-temp"), m = document.getElementById("c-tempo"), res = document.getElementById("c-res");
+    var medido = false;
+    function calc(doUsuario) {
+      var temp = parseFloat(String(t.value).replace(",", ".")), min = parseFloat(String(m.value).replace(",", "."));
+      if (!(temp >= 50 && temp <= 350) || !(min >= 1 && min <= 600)) {
+        res.innerHTML = '<p class="grande">Digite a temperatura e o tempo</p><p>Use a temperatura em °C (por exemplo 180) e o tempo em minutos (por exemplo 40).</p>';
+        return;
+      }
+      var af = Math.round((temp - 20) / 5) * 5, aviso = "";
+      if (af > 200) { af = 200; aviso = "A receita pede mais calor do que a air fryer comum alcança: usamos 200 °C, o máximo dela. Confira antes do fim."; }
+      if (af < 120) { af = 120; aviso = "Temperatura bem baixa para air fryer: usamos 120 °C. Se a receita é de desidratar ou fermentar, siga o manual do seu aparelho."; }
+      var tempo = Math.max(1, Math.round(min * 0.8)), olhar = Math.max(1, Math.round(tempo * 2 / 3));
+      res.innerHTML = '<p class="grande">Na air fryer: ' + af + ' °C por ' + tempo + ' min</p>' +
+        '<p>Dê uma olhada a partir de <strong>' + olhar + ' min</strong> e, se tiver pedaços, sacuda o cesto na metade do tempo.</p>' +
+        (aviso ? '<p class="alerta">⚠️ ' + aviso + '</p>' : "");
+      if (doUsuario && !medido && typeof window.fbq === "function") {
+        medido = true; // um evento por visita, só com números da receita
+        window.fbq("trackCustom", "UsouConversor", { forno_c: temp, forno_min: min });
+      }
+    }
+    var espera;
+    function aoDigitar() { clearTimeout(espera); espera = setTimeout(function () { calc(true); }, 600); }
+    t.addEventListener("input", aoDigitar);
+    m.addEventListener("input", aoDigitar);
+    document.querySelectorAll(".conv-atalhos button").forEach(function (b) {
+      b.addEventListener("click", function () { t.value = b.getAttribute("data-t"); m.value = b.getAttribute("data-m"); calc(true); });
+    });
+    calc(false);
+  })();
+  </script>
+  <script src="produtos.js?v=202612082359"></script>
+  <script src="guia.js?v=202612090300"></script>
+</body>
+</html>

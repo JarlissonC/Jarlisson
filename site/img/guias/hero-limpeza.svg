@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t">
+  <title id="t">Robô do Achadinhos apresentando a limpeza da casa, com o chão brilhando</title>
+  <rect width="720" height="320" rx="24" fill="#eef6f4"/>
+  <circle cx="610" cy="70" r="90" fill="#fff7ef"/>
+  <rect x="0" y="272" width="720" height="48" fill="#d7e9e5"/>
+  <g transform="translate(150 190)">
+    <g id="robo">
+    <line x1="0" y1="-78" x2="0" y2="-98" stroke="#0b5d50" stroke-width="4"/>
+    <circle cx="0" cy="-102" r="8" fill="#ff6b3d"/>
+    <rect x="-42" y="-80" width="84" height="64" rx="16" fill="#cfe6e0" stroke="#0b5d50" stroke-width="4"/>
+    <circle cx="-17" cy="-52" r="9" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+    <circle cx="17" cy="-52" r="9" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+    <circle cx="-15" cy="-51" r="4" fill="#1f2328"/>
+    <circle cx="19" cy="-51" r="4" fill="#1f2328"/>
+    <path d="M-14 -32 Q0 -22 14 -32" fill="none" stroke="#0b5d50" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="-30" cy="-34" r="5" fill="#ffb8a1"/>
+    <circle cx="30" cy="-34" r="5" fill="#ffb8a1"/>
+    <rect x="-10" y="-16" width="20" height="8" fill="#0b5d50"/>
+    <rect x="-38" y="-8" width="76" height="70" rx="12" fill="#0b5d50"/>
+    <rect x="-24" y="4" width="48" height="26" rx="6" fill="#e6f2ef"/>
+    <circle cx="-12" cy="17" r="5" fill="#ff6b3d"/>
+    <circle cx="4" cy="17" r="5" fill="#f5a524"/>
+    <circle cx="18" cy="17" r="3" fill="#0b5d50"/>
+    <rect x="-20" y="40" width="40" height="6" rx="3" fill="#084a40"/>
+    <rect x="-28" y="62" width="16" height="22" rx="5" fill="#084a40"/>
+    <rect x="12" y="62" width="16" height="22" rx="5" fill="#084a40"/>
+  </g>
+    <path d="M38 0 Q80 -20 108 -40" stroke="#0b5d50" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M-38 0 Q-60 20 -58 40" stroke="#0b5d50" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(630 250)">
+    <ellipse cx="0" cy="22" rx="80" ry="10" fill="#bfe0d8"/>
+    <path d="M-40 -26 L-35.519999999999996 -14.48 L-24 -10 L-35.519999999999996 -5.52 L-40 6 L-44.480000000000004 -5.52 L-56 -10 L-44.480000000000004 -14.48 Z" fill="#f5a524"/><path d="M30 -52 L33.36 -43.36 L42 -40 L33.36 -36.64 L30 -28 L26.64 -36.64 L18 -40 L26.64 -43.36 Z" fill="#ff6b3d"/><path d="M45 -4 L47.52 2.4799999999999995 L54 5 L47.52 7.5200000000000005 L45 14 L42.48 7.5200000000000005 L36 5 L42.48 2.4799999999999995 Z" fill="#0b5d50"/>
+  </g>
+
+  <g transform="translate(623 70)" font-family="Segoe UI, Arial, sans-serif">
+    <rect x="-89" y="-24" width="178" height="44" rx="18" fill="#fff" stroke="#0b5d50" stroke-width="3"/>
+    <text x="0" y="6" text-anchor="middle" font-size="19" font-weight="700" fill="#0b5d50">chão limpinho!</text>
+  </g>
+</svg>
