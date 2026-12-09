@@ -24,3 +24,12 @@ Publicar: nada aqui vai para o ar sozinho. Qualquer mudança só é copiada para
 | `guia.js` | Preço do dia, clique em "Ver oferta" (Google Ads + Pixel) e vídeo do YouTube que só carrega ao clicar (youtube-nocookie). |
 | `img/guias/*.svg` | Ilustrações dos guias (feitas para o site, com o robô mascote). |
 | `robots.txt`, `sitemap.xml` | Para o Google achar as páginas. Ao criar um guia novo, acrescente a URL no sitemap. |
+
+## Temas por data (dez/2026)
+
+| Arquivo | O que faz |
+|---|---|
+| `temas.js` | Lista de temas sazonais (Natal, Ano novo, Volta às aulas...): datas, cores, banner e vitrines por regra (nome/categoria/preço). A rotina das 07:00 não mexe nele. Só entra no ar sozinho com `aprovado: true`; prévia com `?tema=natal`, desligar com `?tema=nenhum`. |
+| `img/temas/*.svg` | Artes dos banners (robô mascote). |
+
+O `app.js` carrega o `temas.js` por conta própria, então o `index.html` não muda a cada data. Calendário completo: `calendario/calendario-comercial-2027.md` nos arquivos do projeto.
